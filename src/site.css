@@ -15,7 +15,7 @@ html {
 body {
   margin: 0;
   overflow-x: hidden;
-  background: var(--ds-arena-color-bg);
+  background: var(--ds-arena-color-surface);
   color: var(--ds-arena-color-text-muted);
   font-family: var(--ds-arena-font-body);
   font-size: var(--ds-arena-text-md);
@@ -26,7 +26,7 @@ body {
 
 .hero,
 .page-head {
-  background-color: var(--ds-arena-color-bg);
+  background-color: var(--ds-arena-color-surface-raised);
   background-image: radial-gradient(
     var(--ds-arena-color-border) calc(var(--ds-arena-space-1) / 4),
     transparent calc(var(--ds-arena-space-1) / 4)
@@ -35,12 +35,7 @@ body {
 }
 
 .section {
-  background-color: var(--ds-arena-color-bg);
-  background-image: radial-gradient(
-    var(--ds-arena-color-surface-sunken) calc(var(--ds-arena-space-1) / 4),
-    transparent calc(var(--ds-arena-space-1) / 4)
-  );
-  background-size: var(--ds-arena-space-5) var(--ds-arena-space-5);
+  background-color: var(--ds-arena-color-surface);
 }
 
 .reading-section {
@@ -259,7 +254,7 @@ samp {
   border-bottom-color: var(--ds-arena-color-border);
   border-bottom-style: solid;
   border-bottom-width: calc(var(--ds-arena-space-1) / 4);
-  background: var(--ds-arena-color-surface-sunken);
+  background: var(--ds-arena-color-surface-raised);
 }
 
 .site-header__inner {
@@ -526,7 +521,7 @@ samp {
   border-color: var(--ds-arena-color-border);
   border-style: solid;
   border-width: calc(var(--ds-arena-space-1) / 4);
-  background: var(--ds-arena-color-surface);
+  background: var(--ds-arena-color-surface-raised);
   box-shadow: var(--ds-arena-shadow-card);
 }
 
@@ -979,7 +974,7 @@ samp {
   border-top-color: var(--ds-arena-color-border);
   border-top-style: solid;
   border-top-width: calc(var(--ds-arena-space-1) / 4);
-  background: var(--ds-arena-color-surface-sunken);
+  background: var(--ds-arena-color-surface-raised);
 }
 
 .footer-grid {
@@ -1076,7 +1071,7 @@ samp {
     border-bottom-color: var(--ds-arena-color-border);
     border-bottom-style: solid;
     border-bottom-width: calc(var(--ds-arena-space-1) / 4);
-    background: var(--ds-arena-color-surface-sunken);
+    background: var(--ds-arena-color-surface-raised);
   }
   .nav.is-open { display: flex; }
   .nav a { width: 100%; }
