@@ -396,7 +396,7 @@ samp {
 
 .btn:hover {
   text-decoration: none;
-  transform: translateY(calc(var(--ds-arena-space-1) * -1));
+  filter: brightness(1.08);
 }
 
 .btn:active {
@@ -414,6 +414,7 @@ samp {
 .btn--secondary,
 .btn--ghost {
   border-color: var(--ds-arena-color-border-strong);
+  box-shadow: 0 var(--ds-arena-space-1) 0 var(--ds-arena-color-border-strong);
   background: var(--ds-arena-color-surface-raised);
   color: var(--ds-arena-color-text);
 }
