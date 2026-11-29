@@ -228,7 +228,7 @@ function PageIndex() {
             <div className="hero__split">
             <div className="hero__inner">
               <p className="eyebrow">SNAPTAPP LLC · Independent game studio</p>
-              <h1><span className="text-gradient">More or Less:</span> the trivia game about numbers.</h1>
+              <h1><span className="text-gradient">More or Less:</span> the trivia game about <span className="hero__red">numbers.</span></h1>
               <p className="lede">
                 Every round shows a claim with a believable but wrong number. Decide
                 whether the real answer is more or less before the shot clock runs out.

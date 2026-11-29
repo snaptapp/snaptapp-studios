@@ -241,6 +241,19 @@ samp {
   color: var(--ds-arena-color-lime);
 }
 
+.hero__red,
+.hero .eyebrow {
+  color: var(--ds-arena-color-red);
+}
+
+.hero .eyebrow::before {
+  background: var(--ds-arena-color-red);
+}
+
+.hero__helper a {
+  color: var(--ds-arena-color-lime);
+}
+
 .muted {
   color: var(--ds-arena-color-text-muted);
 }
@@ -515,7 +528,11 @@ samp {
   width: var(--ds-arena-space-2);
   height: var(--ds-arena-space-2);
   border-radius: var(--ds-arena-radius-pill);
-  background: var(--ds-arena-color-amber);
+  background: var(--ds-arena-color-lime);
+}
+
+.trust-strip li:nth-child(even)::before {
+  background: var(--ds-arena-color-red);
 }
 
 .card,
