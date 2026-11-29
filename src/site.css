@@ -469,6 +469,10 @@ samp {
 
 .hero h1 {
   max-width: 18ch;
+  padding-left: var(--ds-arena-space-4);
+  border-left-color: var(--ds-arena-color-red);
+  border-left-style: solid;
+  border-left-width: var(--ds-arena-space-1);
 }
 
 .hero .nowrap {
@@ -477,6 +481,16 @@ samp {
 
 .hero__actions {
   margin-top: var(--ds-arena-space-6);
+}
+
+.hero__actions .btn--secondary {
+  border-color: var(--ds-arena-color-red-dim);
+  color: var(--ds-arena-color-red);
+  box-shadow: var(--ds-arena-shadow-press-red);
+}
+
+.hero__actions .btn--secondary:active {
+  box-shadow: none;
 }
 
 .hero__helper {
