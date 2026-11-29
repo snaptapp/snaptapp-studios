@@ -196,6 +196,7 @@
   .pipeline { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; margin-top: 0.2in; }
   .pipe {
     position: relative; min-height: 2.05in; padding: 11px 9px 10px;
+    display: flex; flex-direction: column; align-items: flex-start;
     background: linear-gradient(180deg, #0e121b 0%, #0a0d14 100%);
     border: 1px solid var(--line); border-radius: 9px;
   }
@@ -203,17 +204,17 @@
   .pipe h3 { font-size: 11.2px; line-height: 1.22; margin: 7px 0 5px; letter-spacing: -0.01em; }
   .pipe p { margin: 0; font-size: 9.1px; line-height: 1.46; color: var(--ink-3); }
   .pipe .tag {
-    position: absolute; left: 9px; bottom: 10px;
+    margin-top: 4px;
     display: inline-block; font-family: var(--mono); font-size: 8px;
     letter-spacing: 0.04em; color: var(--ink-2); background: #151b28;
     border: 1px solid var(--line); border-radius: 3px; padding: 2px 5px;
   }
-  .pipe-why {
+  .pipe .pipe-why {
     margin: 7px 0 0; padding-top: 6px; border-top: 1px solid #171d2a;
     font-size: 9px; line-height: 1.4; color: var(--ink-4);
   }
   .pipe-out {
-    position: absolute; left: 9px; bottom: 29px;
+    margin-top: auto; padding-top: 7px;
     font-family: var(--mono); font-size: 8px; letter-spacing: 0.03em; color: var(--ink-3);
   }
   .pipe-out b { font-weight: 400; }
@@ -233,8 +234,14 @@
   .panel h3 { font-size: 10.2px; letter-spacing: -0.005em; margin-bottom: 2px; }
   .panel .ph { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 7px; }
   .panel .ph span { font-family: var(--mono); font-size: 8px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-4); }
-  .legend { display: flex; gap: 12px; margin-top: auto; padding-top: 4px; font-family: var(--mono); font-size: 8px; color: var(--ink-4); }
-  .legend i { width: 10px; height: 4px; border-radius: 2px; display: inline-block; margin-right: 4px; vertical-align: middle; }
+  .resolution { display: grid; gap: 9px; margin: 3px 0 10px; }
+  .resolution div { border-left: 2px solid var(--cyan); background: var(--surface-2); border-radius: 4px; padding: 9px 11px; }
+  .resolution div:nth-child(2) { border-color: var(--mint); }
+  .resolution div:nth-child(3) { border-color: var(--volt); }
+  .resolution h4 { font-size: 11px; }
+  .resolution p { margin: 3px 0 0; font-size: 9.8px; line-height: 1.45; }
+  .latency-target { margin: auto 0 0; padding-top: 8px; border-top: 1px solid var(--line); font-size: 9.8px; line-height: 1.45; }
+  .latency-target strong { color: var(--volt); }
 
   .receipt { font-family: var(--mono); flex: 1; display: flex; flex-direction: column; }
   .receipt__head {
@@ -255,10 +262,7 @@
     font-size: 8px; letter-spacing: 0.06em; color: var(--volt);
   }
   .receipt__foot span { color: var(--ink-4); }
-  .receipt__spec { margin-top: 10px; padding-top: 8px; border-top: 1px solid var(--line); display: flex; flex-direction: column; gap: 4px; }
-  .receipt__spec div { display: flex; justify-content: space-between; gap: 10px; font-size: 8px; line-height: 1.35; }
-  .receipt__spec span { color: var(--ink-4); letter-spacing: 0.08em; text-transform: uppercase; }
-  .receipt__spec b { color: var(--ink-2); font-weight: 400; }
+  .receipt__note { margin: 9px 0 12px; padding-top: 8px; border-top: 1px solid var(--line); font: 9.8px/1.45 var(--sans); color: var(--ink-2); }
 
   .roundview { margin-top: 0.2in; border: 1px solid var(--line); border-radius: 10px; background: rgba(12, 15, 23, 0.82); padding: 12px 14px 13px; }
   .rv-head { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 8px; }
@@ -278,7 +282,6 @@
   .rv-clock b { color: var(--ink); font-weight: 500; }
   .rv-true { margin-top: 4px; font-size: 19px; line-height: 1; color: var(--mint); font-weight: 650; letter-spacing: -0.03em; }
   .rv-true small { font-size: 9px; color: var(--ink-3); font-weight: 500; letter-spacing: 0.04em; }
-  .rv-tag { display: inline-block; margin-top: 8px; font-family: var(--mono); font-size: 8px; color: var(--mint); border: 1px solid rgba(123, 224, 164, 0.3); background: rgba(123, 224, 164, 0.07); border-radius: 3px; padding: 2px 5px; }
   .rv-detail { margin-top: 7px; font-family: var(--mono); font-size: 8px; line-height: 1.45; color: var(--ink-4); }
   .rv-arrow { display: flex; align-items: center; justify-content: center; color: #3a4359; font-size: 10px; }
 
@@ -305,23 +308,12 @@
   .step p { margin: 2px 0 0; font-size: 9.8px; line-height: 1.46; color: var(--ink-3); }
   .step p code { font-size: 9px; }
 
-  .matrix { width: 100%; border-collapse: collapse; }
-  .matrix th {
-    font-family: var(--mono); font-size: 8px; font-weight: 500; letter-spacing: 0.05em;
-    text-transform: uppercase; color: var(--ink-4); padding: 0 2px 6px; text-align: center;
-    border-bottom: 1px solid var(--line); vertical-align: bottom; line-height: 1.35;
-  }
-  .matrix th:first-child { text-align: left; }
-  .matrix td { padding: 6.8px 2px; border-bottom: 1px solid #161b27; text-align: center; }
-  .matrix td:first-child { text-align: left; font-size: 9px; color: var(--ink-2); padding-right: 4px; }
-  .matrix tr:last-child td { border-bottom: 0; }
-  .dot { display: inline-block; width: 7.5px; height: 7.5px; border-radius: 50%; }
-  .dot.c { background: var(--cyan); box-shadow: 0 0 6px rgba(34, 211, 238, 0.5); }
-  .dot.v { background: var(--volt); box-shadow: 0 0 6px rgba(204, 255, 0, 0.35); }
-  .dot.p { background: var(--purple); box-shadow: 0 0 6px rgba(168, 85, 247, 0.4); }
-  .dot.g { background: var(--mint); box-shadow: 0 0 6px rgba(123, 224, 164, 0.4); }
-  .dot.n { background: #1a2030; border: 1px solid #283044; }
-  .matrix-note { margin-top: 6px; font-family: var(--mono); font-size: 8px; color: var(--ink-4); letter-spacing: 0.03em; }
+  .model-panel { min-height: 0; }
+  .models { width: 100%; border-collapse: collapse; text-align: left; font-size: 10.3px; line-height: 1.4; }
+  .models th { padding: 4px 8px 7px 0; border-bottom: 1px solid var(--line-2); color: var(--ink-2); font-weight: 600; }
+  .models td { padding: 8px 8px 8px 0; border-bottom: 1px solid var(--line); }
+  .models td:last-child { color: var(--mint); }
+  .models tbody tr:last-child td { border-bottom: 0; padding-bottom: 0; }
 
   .gate { margin-top: 12px; border: 1px solid var(--line); border-radius: 8px; padding: 10px 11px; background: rgba(12, 15, 23, 0.75); }
   .gate .gtitle { font-family: var(--mono); font-size: 8px; letter-spacing: 0.13em; text-transform: uppercase; color: var(--ink-4); margin-bottom: 9px; }
@@ -330,11 +322,8 @@
   .gate .stat span { display: block; margin-top: 4px; font-size: 8px; line-height: 1.35; color: var(--ink-3); }
   .gate .flow {
     margin-top: 10px; padding-top: 8px; border-top: 1px solid var(--line);
-    display: flex; align-items: center; gap: 7px;
-    font-family: var(--mono); font-size: 8px; color: var(--ink-3);
+    font-size: 9.8px; line-height: 1.45; color: var(--ink-2);
   }
-  .gate .flow code { font-size: 8px; }
-  .gate .flow .arrow { color: var(--ink-4); }
 
   .flywheel { margin-top: 0.22in; padding-top: 0.14in; border-top: 1px solid var(--line); }
   .fw-head { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 8px; }
@@ -588,31 +577,30 @@
     <div class="eyebrow">Google Cloud × Gemini Enterprise Agent Platform</div>
     <h1>More or Less<span class="accent">.</span></h1>
     <p class="kicker">Technical Architecture Brief</p>
-    <p class="intro">A real-time multiplayer trivia game where every generated answer is <strong>grounded in Google Search</strong>, calibrated by a <strong>deterministic math kernel</strong>, and audited before it reaches players.</p>
+    <p class="intro">More or Less is live on the web with Solitaire and Arena. We built custom-topic trivia with <strong>Gemini and Google Search grounding</strong>. Additional Google Cloud credits would fund its public rollout.</p>
   </div>
 
   <div class="stats">
-    <div class="stat"><b>100</b><span>entrants per arena</span></div>
-    <div class="stat"><b>&lt;2 s</b><span>generated round</span></div>
-    <div class="stat"><b>0.0%</b><span>answer-leak gate</span></div>
-    <div class="stat"><b>7</b><span>metrics before promotion</span></div>
+    <div class="stat"><b>100</b><span>Arena entrant cap</span></div>
+    <div class="stat"><b>60 s</b><span>Solitaire &amp; Arena matches</span></div>
+    <div class="stat"><b>&lt;2 s</b><span>First generated round target</span></div>
+    <div class="stat"><b>7</b><span>Model evaluation metrics</span></div>
   </div>
 
   <div class="cover-body">
     <div class="cover-left">
       <div class="kf-head">
         <h2>Architecture overview</h2>
-        <span>8 pillars</span>
       </div>
       <ul class="bullets">
         <li><strong>Core loop.</strong> Players decide whether the true figure is higher or lower than a plausible distractor before the match clock expires.</li>
-        <li><strong>Search-grounded generation.</strong> Curated rounds serve from a verified fact bank; custom topics (staged for public rollout) call Gemini 3.5 Flash Lite with mandatory Google Search grounding.</li>
-        <li><strong>Grounding provenance.</strong> Every generated round carries a <code>grounding_receipt</code> recording its web queries and source support spans.</li>
-        <li><strong>Deterministic distractors.</strong> DDM-4, a deterministic math kernel shared across Go and TypeScript, derives every presented distractor number.</li>
-        <li><strong>Multi-stage fact audit.</strong> Gemini 3.8 Flash cross-checks claims against primary sources; a 7-metric, 0.0% redline gate admits facts to Firestore.</li>
-        <li><strong>Automated dispute arbitration.</strong> The Fact Ombudsman runs adversarial Search checks on Cloud Run and evicts debunked facts from the hot cache.</li>
-        <li><strong>Continuous SFT &amp; LoRA pipeline.</strong> Audited facts export into Gemini SFT corpora; Gemma 2 9B LoRA evaluation adapters are planned.</li>
-        <li><strong>Solo and multiplayer modes.</strong> Solitaire runs offline from a verified snapshot deck; Arena seats up to 100 entrants on server-authoritative Durable Objects.</li>
+        <li><strong>Search-grounded generation.</strong> Curated rounds use a verified fact bank. Custom topics can use Gemini 3.5 Flash Lite with Google Search grounding.</li>
+        <li><strong>Grounding coverage.</strong> A <code>grounding_receipt</code> logs counts of queries, source supports, and covered rounds per pack attempt.</li>
+        <li><strong>Deterministic distractors.</strong> DDM-4 derives the number players compare against the true value. Go and TypeScript implement the same rules.</li>
+        <li><strong>Fact audit.</strong> Fact Foundry checks the sources and derivation for pending Firestore facts before qualifying them for export.</li>
+        <li><strong>Dispute review.</strong> The Fact Ombudsman searches for counter-evidence and can block disputed claims from serving through Cloudflare KV.</li>
+        <li><strong>Fine-tuning datasets.</strong> We export audited facts in Vertex AI training format. Gemma 2 9B adapter evaluation is planned.</li>
+        <li><strong>Solo and multiplayer.</strong> Solitaire runs offline from a snapshot deck. Arena uses Cloudflare Durable Objects for server-authoritative matches.</li>
       </ul>
       <div class="playnote">
         <span class="ptag">Live</span>
@@ -646,10 +634,10 @@
         <dl>
           <div class="f"><dt>Cloud</dt><dd>Google Cloud <span>· </span><code>more-or-less-505908</code></dd></div>
           <div class="f"><dt>AI platform</dt><dd>Gemini Enterprise Agent Platform</dd></div>
-          <div class="f"><dt>Models</dt><dd>Gemini Decision-1 · 3.5 Flash Lite · 3.8 Flash · Gemma 2 9B</dd></div>
-          <div class="f"><dt>Grounding</dt><dd>Google Search <span>· mandatory on generated rounds</span></dd></div>
-          <div class="f"><dt>Guardrails</dt><dd>DDM-4 math kernel <span>· 7-metric gate</span></dd></div>
-          <div class="f"><dt>Runtime</dt><dd>Cloud Run (Go) · Cloud Firestore · BigQuery · Firebase</dd></div>
+          <div class="f"><dt>Models</dt><dd>Gemini Decision-1 · 3.5 Flash Lite · 3.8 Flash</dd></div>
+          <div class="f"><dt>Grounding</dt><dd>Google Search <span>· custom-topic generation</span></dd></div>
+          <div class="f"><dt>Guardrails</dt><dd>Grounding checks · DDM-4 math · fact audits</dd></div>
+          <div class="f"><dt>Runtime</dt><dd>Cloud Run (Go) · Cloud Firestore · Firebase · Cloudflare</dd></div>
         </dl>
       </div>
     </aside>
@@ -698,30 +686,30 @@
 
   <div class="eyebrow"><span class="idx">01</span> The hot path</div>
   <h2>Live round generation pipeline</h2>
-  <p class="lede">From player topic to synchronized round in under two seconds. <strong>Every generated claim carries source citations and a deterministically derived distractor.</strong></p>
+  <p class="lede">For an uncached custom topic, the edge Worker checks safety and scope before calling Cloud Run. The Go service checks grounding and derives the distractor before streaming a round.</p>
 
   <div class="pipeline">
     <div class="pipe">
       <div class="num">01</div>
       <h3>Scope gate</h3>
-      <p>Gemini Decision-1 (Decisions API) scores safety and scope routing in one zero-output-token pass.</p>
-      <p class="pipe-why">Filters unsafe or bank-covered topics before generation quota is spent.</p>
+      <p>Gemini Decision-1 checks safety and routes topics covered by the fact bank.</p>
+      <p class="pipe-why">The edge makes this decision before charging generation quota.</p>
       <div class="pipe-out"><b style="color:var(--cyan)">→</b> scope verdict</div>
       <span class="tag">Gemini Decision-1</span>
     </div>
     <div class="pipe">
       <div class="num">02</div>
       <h3>Cloud Run</h3>
-      <p><code>agent-go</code> receives an OIDC-authenticated request from the edge worker.</p>
-      <p class="pipe-why">Service-to-service OIDC keeps model credentials isolated server-side.</p>
+      <p>The edge Worker calls <code>agent-go</code> on Cloud Run with an OIDC identity token.</p>
+      <p class="pipe-why">Model credentials stay on the server.</p>
       <div class="pipe-out"><b style="color:var(--mint)">→</b> OIDC request</div>
       <span class="tag">Google Cloud Run · OIDC</span>
     </div>
     <div class="pipe">
       <div class="num">03</div>
       <h3>Grounded generation</h3>
-      <p>Gemini 3.5 Flash Lite retrieves factual quantities with <code>google_search</code> grounding.</p>
-      <p class="pipe-why">Responses without search grounding spans are rejected.</p>
+      <p>Gemini 3.5 Flash Lite finds factual quantities with Google Search grounding.</p>
+      <p class="pipe-why">The service checks web source support for each ordinary custom-topic round.</p>
       <div class="pipe-out"><b style="color:var(--volt)">→</b> grounded claim</div>
       <span class="tag">Gemini 3.5 Flash Lite</span>
     </div>
@@ -735,95 +723,45 @@
     </div>
     <div class="pipe">
       <div class="num">05</div>
-      <h3>Stream &amp; sync</h3>
-      <p>NDJSON rounds stream to the room state machine; entrants share a single server clock.</p>
-      <p class="pipe-why">Server-authoritative timers keep all entrants synchronized.</p>
-      <div class="pipe-out"><b style="color:var(--cyan)">→</b> synchronized round</div>
-      <span class="tag">under 2 s</span>
+      <h3>Stream rounds</h3>
+      <p>Validated rounds stream from Cloud Run as newline-delimited JSON.</p>
+      <p class="pipe-why">Rounds can arrive before the full pack is ready.</p>
+      <div class="pipe-out"><b style="color:var(--cyan)">→</b> playable round</div>
+      <span class="tag">NDJSON</span>
     </div>
   </div>
 
   <div class="panels">
     <div class="panel">
       <div class="ph">
-        <h3>Latency ladder</h3>
-        <span>log scale · documented budgets</span>
+        <h3>Pack resolution</h3>
       </div>
-      <svg viewBox="0 0 420 214" width="100%" role="img" aria-label="Latency ladder from under one millisecond to sixty seconds">
-        <defs>
-          <linearGradient id="gCyan" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee" stop-opacity="0.55"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
-          <linearGradient id="gMint" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7be0a4" stop-opacity="0.5"/><stop offset="1" stop-color="#7be0a4"/></linearGradient>
-          <linearGradient id="gVolt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ccff00" stop-opacity="0.45"/><stop offset="1" stop-color="#ccff00"/></linearGradient>
-          <linearGradient id="gPurp" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a855f7" stop-opacity="0.35"/><stop offset="1" stop-color="#a855f7"/></linearGradient>
-        </defs>
-        <g font-family="JBMono" font-size="6" fill="#5d6577" letter-spacing="0.4">
-          <text x="135.5" y="12" text-anchor="middle">1 ms</text>
-          <text x="186.9" y="12" text-anchor="middle">10 ms</text>
-          <text x="238.3" y="12" text-anchor="middle">100 ms</text>
-          <text x="289.7" y="12" text-anchor="middle">1 s</text>
-          <text x="341.1" y="12" text-anchor="middle">10 s</text>
-        </g>
-        <g stroke="#1c2230" stroke-width="0.7">
-          <line x1="135.5" y1="20" x2="135.5" y2="204"/>
-          <line x1="186.9" y1="20" x2="186.9" y2="204"/>
-          <line x1="238.3" y1="20" x2="238.3" y2="204"/>
-          <line x1="289.7" y1="20" x2="289.7" y2="204"/>
-          <line x1="341.1" y1="20" x2="341.1" y2="204"/>
-        </g>
-        <g font-family="Inter" font-size="8.2" fill="#c3cadb">
-          <text x="110" y="45" text-anchor="end">Curated snapshot</text>
-          <text x="110" y="75" text-anchor="end">Warm cache</text>
-          <text x="110" y="105" text-anchor="end">Generated round</text>
-          <text x="110" y="135" text-anchor="end">Preview window</text>
-          <text x="110" y="165" text-anchor="end">Feedback window</text>
-          <text x="110" y="195" text-anchor="end">Match clock</text>
-        </g>
-        <g>
-          <rect x="120" y="36" width="15.5" height="12" rx="2.5" fill="url(#gCyan)"/>
-          <rect x="120" y="66" width="66.9" height="12" rx="2.5" fill="url(#gMint)"/>
-          <rect x="120" y="96" width="185.1" height="12" rx="2.5" fill="url(#gVolt)"/>
-          <rect x="120" y="126" width="169.7" height="12" rx="2.5" fill="url(#gPurp)" opacity="0.8"/>
-          <rect x="120" y="156" width="163.3" height="12" rx="2.5" fill="url(#gPurp)" opacity="0.9"/>
-          <rect x="120" y="186" width="261.1" height="12" rx="2.5" fill="url(#gPurp)"/>
-        </g>
-        <g font-family="JBMono" font-size="6.4" fill="#8d95a9">
-          <text x="140.5" y="45">&lt; 1 ms</text>
-          <text x="191.9" y="75">&lt; 10 ms</text>
-          <text x="310.1" y="105">&lt; 2 s</text>
-          <text x="294.7" y="135">1.0 s</text>
-          <text x="288.3" y="165">750 ms</text>
-          <text x="386.1" y="195">60 s</text>
-        </g>
-      </svg>
-      <div class="legend">
-        <span><i style="background:linear-gradient(90deg,#22d3ee,#ccff00)"></i>system path</span>
-        <span><i style="background:#a855f7"></i>player clock</span>
+      <div class="resolution">
+        <div><h4>Curated fact bank</h4><p>Assembles a pack from the deployed snapshot for topics with qualified facts.</p></div>
+        <div><h4>Cloudflare KV</h4><p>Reuses a previously generated pack when a valid cache entry is available.</p></div>
+        <div><h4>Cloud Run + Gemini</h4><p>Generates grounded rounds for uncached custom topics after safety and scope checks.</p></div>
       </div>
+      <p class="latency-target"><strong>First generated round target</strong> under 2 seconds.</p>
     </div>
 
     <div class="panel">
       <div class="ph">
-        <h3>Grounding metadata</h3>
-        <span>per generated round</span>
+        <h3>Grounding telemetry</h3>
+        <span>per pack attempt</span>
       </div>
       <div class="receipt">
         <div class="receipt__head">
           <b>grounding_receipt</b>
-          <span>telemetry</span>
+          <span>log event</span>
         </div>
         <ul class="checks">
-          <li>Model ID and grounding tool recorded</li>
-          <li>Web search queries retained</li>
-          <li>Source support spans mapped to the claim</li>
-          <li>Distractor digest bound to the verified number</li>
-          <li>Validated before the round is served</li>
+          <li>Counts of web search queries and sources</li>
+          <li>Counts of grounding supports and valid supports</li>
+          <li>Covered rounds and rounds returned</li>
+          <li>Attempt number and outcome</li>
         </ul>
-        <div class="receipt__spec">
-          <div><span>model</span><b>gemini-3.5-flash-lite</b></div>
-          <div><span>tool</span><b>google_search</b></div>
-          <div><span>guard</span><b>DDM-4 · SHA-256 digest</b></div>
-        </div>
-        <div class="receipt__foot">Unverified rounds fail closed. <span>· auditable downstream</span></div>
+        <p class="receipt__note">The service checks web source support as it validates each search-grounded round. The log records aggregate counts.</p>
+        <div class="receipt__foot">Topic length logged. <span>· topic text omitted</span></div>
       </div>
     </div>
   </div>
@@ -844,13 +782,12 @@
       <div class="rv-card">
         <div class="rv-label">Call</div>
         <div class="rv-call">MORE</div>
-        <div class="rv-clock">60 s match clock<br>Custom topic · live</div>
+        <div class="rv-clock">Illustrative round</div>
       </div>
       <div class="rv-arrow">→</div>
       <div class="rv-card">
         <div class="rv-label">Reveal</div>
         <div class="rv-true">17,500.0 <small>MPH</small></div>
-        <div class="rv-tag">grounding_receipt ✓</div>
         <div class="rv-detail">true number · points · short explanation · report control</div>
       </div>
     </div>
@@ -890,17 +827,17 @@
 
   <div class="eyebrow"><span class="idx">02</span> Cold path</div>
   <h2>Offline fact verification pipeline</h2>
-  <p class="lede">Fact discovery and auditing run offline in Fact Foundry. Candidate claims enter the serving snapshot only after passing source verification, DDM-4 precomputation, and all seven quality gates.</p>
+  <p class="lede">Fact Foundry discovers and audits numerical claims outside the player request path. Qualified facts become eligible for the serving snapshot after the banked-fact audit.</p>
 
   <div class="split">
     <div class="chain">
       <div class="step">
         <span class="n">01</span><h3>Crawl</h3>
-        <p>Gemini 3.8 Flash expands a subject into candidate numeric claims and their sources.</p>
+        <p>By default, Gemini 3.8 Flash finds candidate claims and sources. New facts enter Cloud Firestore as <code>pending</code>.</p>
       </div>
       <div class="step">
         <span class="n">02</span><h3>Verify</h3>
-        <p>Each claim is cross-checked against primary web sources with Google Search grounding.</p>
+        <p>The banked-fact auditor checks the evidence supporting each candidate claim.</p>
       </div>
       <div class="step">
         <span class="n">03</span><h3>Classify</h3>
@@ -908,58 +845,49 @@
       </div>
       <div class="step">
         <span class="n">04</span><h3>Calibrate</h3>
-        <p>DDM-4 precomputes decoy sweeps across surprise factors <code>0–3</code> for every fact.</p>
+        <p>DDM-4 precomputes distractors across surprise factors <code>0–3</code>.</p>
       </div>
       <div class="step">
-        <span class="n">05</span><h3>Gate</h3>
-        <p>Seven metrics, zero tolerance: <strong>0.0% redline</strong> and <strong>0.0% answer-leak</strong>.</p>
+        <span class="n">05</span><h3>Qualify</h3>
+        <p>The audit checks the evidence, fact content, and derived values against the fact bank's serving rules.</p>
       </div>
       <div class="step">
         <span class="n">06</span><h3>Promote</h3>
-        <p>Facts move <code>pending → active</code> in Cloud Firestore, ready for the edge snapshot.</p>
+        <p>Qualified facts move <code>pending → active</code> in Firestore. Export and deployment publish the edge snapshot.</p>
       </div>
     </div>
 
     <div>
-      <div class="panel" style="padding-bottom:12px">
+      <div class="panel model-panel">
         <div class="ph">
           <h3>Model allocation</h3>
-          <span>Gemini Enterprise Agent Platform</span>
         </div>
-        <table class="matrix">
+        <table class="models">
           <thead>
             <tr>
-              <th>Workload</th>
-              <th>Decision<br>1</th>
-              <th>3.5<br>Flash Lite</th>
-              <th>3.8<br>Flash</th>
-              <th>Gemma 2<br>9B</th>
-              <th>Google<br>Search</th>
+              <th scope="col">Workload</th>
+              <th scope="col">Default model</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td>Scope &amp; safety gate</td><td><i class="dot c"></i></td><td><i class="dot n"></i></td><td><i class="dot n"></i></td><td><i class="dot n"></i></td><td><i class="dot n"></i></td></tr>
-            <tr><td>Live pack generation</td><td><i class="dot n"></i></td><td><i class="dot c"></i></td><td><i class="dot n"></i></td><td><i class="dot n"></i></td><td><i class="dot g"></i></td></tr>
-            <tr><td>Fact Foundry audit</td><td><i class="dot n"></i></td><td><i class="dot n"></i></td><td><i class="dot v"></i></td><td><i class="dot n"></i></td><td><i class="dot g"></i></td></tr>
-            <tr><td>Dispute referee</td><td><i class="dot n"></i></td><td><i class="dot c"></i></td><td><i class="dot v"></i></td><td><i class="dot n"></i></td><td><i class="dot g"></i></td></tr>
-            <tr><td>Ops portal review</td><td><i class="dot n"></i></td><td><i class="dot n"></i></td><td><i class="dot v"></i></td><td><i class="dot n"></i></td><td><i class="dot g"></i></td></tr>
-            <tr><td>SFT &amp; adapters</td><td><i class="dot n"></i></td><td><i class="dot n"></i></td><td><i class="dot v"></i></td><td><i class="dot p"></i></td><td><i class="dot n"></i></td></tr>
+            <tr><td>Scope and safety</td><td>Gemini Decision-1</td></tr>
+            <tr><td>Custom-topic generation</td><td>Gemini 3.5 Flash Lite</td></tr>
+            <tr><td>Fact Foundry audit</td><td>Gemini 3.8 Flash</td></tr>
+            <tr><td>Automated dispute review</td><td>Gemini 3.5 Flash Lite</td></tr>
+            <tr><td>Operations copilots</td><td>Gemini 3.8 Flash</td></tr>
           </tbody>
         </table>
-        <div class="matrix-note">● active role &nbsp;·&nbsp; ○ not used on that workload</div>
       </div>
 
       <div class="gate">
-        <div class="gtitle">Promotion gate</div>
+        <div class="gtitle">Fine-tuned model evaluation</div>
         <div class="row">
-          <div class="stat"><b>7</b><span>metrics in the gate</span></div>
-          <div class="stat"><b>0.0%</b><span>redline rate</span></div>
-          <div class="stat"><b>0.0%</b><span>answer-leak rate</span></div>
+          <div class="stat"><b>7</b><span>required metrics</span></div>
+          <div class="stat"><b>0.0%</b><span>safety redline limit</span></div>
+          <div class="stat"><b>0.0%</b><span>answer-leak limit</span></div>
         </div>
         <div class="flow">
-          <code>pending</code> <span class="arrow">→</span> <code>active</code>
-          <span style="color:var(--ink-4)">·</span>
-          <span>all 7 checks required for promotion</span>
+          Candidate adapters must meet these thresholds before approval for offline fact generation.
         </div>
       </div>
     </div>
@@ -967,8 +895,7 @@
 
   <div class="flywheel">
     <div class="fw-head">
-      <h3>Closed-loop fine-tuning</h3>
-      <span>audited facts → SFT export → planned adapters</span>
+      <h3>Fine-tuning datasets and roadmap</h3>
     </div>
     <div class="fw-row">
       <div class="fw">
@@ -979,20 +906,20 @@
       <div class="fw-arrow">→</div>
       <div class="fw">
         <div class="n">02</div>
-        <b>Hermetic export</b>
-        <span class="d">agent-go export-sft</span>
+        <b>Dataset export</b>
+        <span class="d">Vertex AI format · implemented</span>
       </div>
       <div class="fw-arrow">→</div>
       <div class="fw">
         <div class="n">03</div>
-        <b>Fine-tune</b>
+        <b>Planned fine-tuning</b>
         <span class="d">Gemini SFT · Gemma 2 9B LoRA</span>
       </div>
       <div class="fw-arrow">→</div>
       <div class="fw">
         <div class="n">04</div>
-        <b>Evaluate</b>
-        <span class="d">7 metrics · 0.0% redline · model_adapters</span>
+        <b>Adapter evaluation</b>
+        <span class="d">Offline quality and safety checks</span>
       </div>
     </div>
   </div>
@@ -1002,22 +929,22 @@
       <h3>Live dispute arbitration</h3>
       <span>Fact Ombudsman · Cloud Run · adversarial Search</span>
     </div>
-    <p class="v-intro">Player-submitted disputes trigger an automated review on Cloud Run: counter-evidence queries run against primary sources, and the Ombudsman applies one of three rulings immediately.</p>
+    <p class="v-intro">For grounded review, the Fact Ombudsman searches for counter-evidence on Cloud Run. Its ruling can trigger a Cloudflare KV blocklist entry. Firestore retirement follows a separate audit or moderation process.</p>
     <div class="v-grid">
       <div class="verdict">
         <code>VERIFIED_CANONICAL</code>
-        <p>Claim upheld against primary sources. The fact remains active and the dispute closes.</p>
-        <div class="v-next">→ remains in rotation</div>
+        <p>The available evidence supports the claim.</p>
+        <div class="v-next">→ no blocklist entry</div>
       </div>
       <div class="verdict red">
         <code>DEBUNKED_AND_EVICTED</code>
-        <p>Counter-evidence confirmed. The fact is blocklisted in KV and queued for retirement.</p>
-        <div class="v-next">→ cached rounds invalidated</div>
+        <p>Counter-evidence contradicts the claim.</p>
+        <div class="v-next">→ block from serving through KV</div>
       </div>
       <div class="verdict volt">
         <code>AMBIGUOUS_UNIT</code>
-        <p>Unit scale or phrasing is ambiguous. The fact is quarantined for editorial revision.</p>
-        <div class="v-next">→ held out of rotation</div>
+        <p>The unit scale or phrasing makes the answer ambiguous.</p>
+        <div class="v-next">→ can block from serving through KV</div>
       </div>
     </div>
   </div>
@@ -1068,13 +995,13 @@
         </div>
         <div class="mode">
           <div class="mt"><h3>Arena</h3><span class="badge">Up to 100</span></div>
-          <p>One frozen deck for every entrant, each playing at their own pace over WebSockets. A lobby opens 20 seconds after the first human joins, and seeded bots fill a thin room to eight.</p>
+          <p>Entrants play the same deck at their own pace over WebSockets. The first human starts a 20-second lobby countdown. Bots can fill the room to eight.</p>
           <div class="meta">60 s server clock · up to 100 entrants</div>
         </div>
         <div class="mode">
           <div class="mt"><h3>Scoring</h3><span class="badge">launchScore</span></div>
-          <p>A correct answer scores up to 1,000, losing a point for every 10 ms past the first second. A wrong answer costs 500; a skip or an unanswered round scores 0.</p>
-          <div class="meta">max 1,000 · wrong -500 · skip 0</div>
+          <p>A correct answer scores up to 1,000 points, with a deduction of one point per 10 ms after the first second. A wrong answer costs 500 to 1,000 points, depending on speed.</p>
+          <div class="meta">skip or unanswered · 0 points</div>
         </div>
         <div class="mode">
           <div class="mt"><h3>Standings</h3><span class="badge">Arena</span></div>
@@ -1084,7 +1011,7 @@
       </div>
 
       <div class="clock">
-        <div class="ch"><h3>Match clock</h3><span>60 seconds, both modes</span></div>
+        <div class="ch"><h3>Match timing</h3><span>seconds</span></div>
         <div class="clocks">
           <div class="c">
             <svg width="62" height="62" viewBox="0 0 62 62" aria-hidden="true">
@@ -1093,32 +1020,32 @@
                 stroke-dasharray="144.5 144.5" transform="rotate(-90 31 31)"/>
               <text x="31" y="35" text-anchor="middle" font-family="JBMono" font-size="10" fill="#ffffff">60</text>
             </svg>
-            <b>MATCH</b><span>seconds</span>
+            <b>MATCH</b><span>Both modes</span>
           </div>
           <div class="c">
             <svg width="62" height="62" viewBox="0 0 62 62" aria-hidden="true">
               <circle cx="31" cy="31" r="23" fill="none" stroke="#1b2130" stroke-width="5"/>
               <circle cx="31" cy="31" r="23" fill="none" stroke="#ccff00" stroke-width="5" stroke-linecap="round"
                 stroke-dasharray="144.5 144.5" transform="rotate(-90 31 31)"/>
-              <text x="31" y="35" text-anchor="middle" font-family="JBMono" font-size="10" fill="#ffffff">1.0</text>
+              <text x="31" y="35" text-anchor="middle" font-family="JBMono" font-size="10" fill="#ffffff">2.5</text>
             </svg>
-            <b>PREVIEW</b><span>seconds</span>
+            <b>PREVIEW</b><span>Solitaire</span>
           </div>
           <div class="c">
             <svg width="62" height="62" viewBox="0 0 62 62" aria-hidden="true">
               <circle cx="31" cy="31" r="23" fill="none" stroke="#1b2130" stroke-width="5"/>
               <circle cx="31" cy="31" r="23" fill="none" stroke="#a855f7" stroke-width="5" stroke-linecap="round"
                 stroke-dasharray="144.5 144.5" transform="rotate(-90 31 31)"/>
-              <text x="31" y="35" text-anchor="middle" font-family="JBMono" font-size="9" fill="#ffffff">0.75</text>
+              <text x="31" y="35" text-anchor="middle" font-family="JBMono" font-size="10" fill="#ffffff">3</text>
             </svg>
-            <b>FEEDBACK</b><span>seconds</span>
+            <b>REVEAL</b><span>Arena</span>
           </div>
         </div>
       </div>
 
       <div class="custom-topic">
         <span class="ctag">Custom topics</span>
-        <p>Deployed on Cloud Run (<code>agent-go</code>) with Gemini Decision-1 and Gemini 3.5 Flash Lite Search grounding — staged for public rollout next.</p>
+        <p>The Cloud Run generation service and Gemini topic routing are built. Public rollout depends on funding additional Google Cloud usage.</p>
       </div>
     </div>
 
@@ -1152,13 +1079,13 @@
       </svg>
       <div>
         <h3>Server-authoritative sync</h3>
-        <p>Each Durable Object room freezes the deck at match start, enforces the 60 s clock, and verifies every answer before persisting standings.</p>
+        <p>Each Cloudflare Durable Object room freezes the deck, enforces the 60-second clock, and verifies answers before persisting standings.</p>
         <div class="tagline">WebSockets · zero client clock trust</div>
       </div>
     </div>
 
     <div class="quote">
-      <p>One Flutter codebase.<br><span>Firebase Remote Config, GA4 &amp; Crashlytics wired end-to-end.</span></p>
+      <p>One Flutter codebase.<br><span>Firebase Remote Config and Analytics, plus Crashlytics in native builds.</span></p>
       <div class="src">Live on web<br>moreorless.app · WASM/Impeller</div>
     </div>
   </div>
@@ -1227,7 +1154,7 @@
       <div class="gphone"><img src="data:image/png;base64,__SHOT_REVEAL__" alt="More or Less grounded reveal screen"></div>
       <div class="gcap">
         <div class="gn">03 · Verification</div>
-        <h3>Grounded reveal</h3>
+        <h3>Answer reveal</h3>
         <p>Crossed-out decoy, true verified figure, launchScore delta, and short source explanation.</p>
       </div>
     </div>
@@ -1287,12 +1214,11 @@
   </header>
 
   <div class="eyebrow"><span class="idx">05</span> Infrastructure</div>
-  <h2>Production infrastructure &amp; roadmap</h2>
-  <p class="lede">Built on managed Google Cloud, Gemini, and Firebase services in project <code style="white-space:nowrap">more-or-less-505908</code> for low-overhead global operation.</p>
+  <h2>Infrastructure &amp; rollout plan</h2>
+  <p class="lede">Google Cloud project <code style="white-space:nowrap">more-or-less-505908</code> supports generation and the game backend. Cloudflare runs multiplayer rooms at the edge.</p>
 
   <div class="layers-head">
-    <h3>Google Cloud services in production</h3>
-    <span>project more-or-less-505908</span>
+    <h3>Game services</h3>
   </div>
 
   <div class="layers">
@@ -1303,13 +1229,14 @@
         <span class="chip">Firebase Auth</span>
         <span class="chip">Remote Config</span>
         <span class="chip">GA4 &amp; Firebase Analytics</span>
-        <span class="chip">Crashlytics &amp; Perf</span>
+        <span class="chip">Performance Monitoring</span>
+        <span class="chip">Crashlytics · native</span>
       </div>
     </div>
     <div class="layer">
       <div class="lbl">Edge</div>
       <div class="chips">
-        <span class="chip hot">Durable Object WebSockets</span>
+        <span class="chip hot">Cloudflare Durable Objects · WebSockets</span>
         <span class="chip">server-authoritative Arena</span>
         <span class="chip">Firebase Hosting</span>
       </div>
@@ -1328,9 +1255,8 @@
       <div class="lbl">Services</div>
       <div class="chips">
         <span class="chip">Cloud Run · <code>agent-go</code></span>
-        <span class="chip">Cloud Run Jobs · foundry</span>
         <span class="chip">Cloud Functions v2</span>
-        <span class="chip">Cloud Build</span>
+        <span class="chip">Cloud Scheduler · Daily Blitz</span>
         <span class="chip">OIDC</span>
         <span class="chip">OpenTelemetry</span>
       </div>
@@ -1339,9 +1265,8 @@
       <div class="lbl">Data &amp; Ops</div>
       <div class="chips">
         <span class="chip">Cloud Firestore · <code>fact_bank</code></span>
-        <span class="chip">BigQuery · GenAI telemetry</span>
-        <span class="chip">Cloud Storage</span>
-        <span class="chip">Cloud Logging &amp; Trace</span>
+        <span class="chip">Cloud Logging</span>
+        <span class="chip">Cloudflare KV · pack cache</span>
       </div>
     </div>
   </div>
@@ -1352,7 +1277,7 @@
       <span>web live · mobile staged</span>
     </div>
     <div class="sec-grid">
-      <div class="sec"><b>Firebase App Check</b><p>Attestation token attached to every client request.</p></div>
+      <div class="sec"><b>Firebase App Check</b><p>App attestation protects designated endpoints.</p></div>
       <div class="sec"><b>Play Integrity</b><p>Android app and device integrity verdicts (mobile launch).</p></div>
       <div class="sec"><b>App Attest</b><p>iOS app and device attestation (mobile launch).</p></div>
       <div class="sec"><b>reCAPTCHA Enterprise</b><p>Web abuse and bot scoring (live).</p></div>
@@ -1361,50 +1286,46 @@
 
   <div class="division">
     <div class="dcol">
-      <h4>Google-managed</h4>
+      <h4>Build &amp; scheduling</h4>
       <div class="chips">
-        <span class="chip">Cloud Run</span><span class="chip">Cloud Firestore</span>
-        <span class="chip">BigQuery</span><span class="chip">Cloud Storage</span>
-        <span class="chip">Cloud Logging &amp; Trace</span><span class="chip">Firebase</span>
-        <span class="chip">Google Search</span>
-        <span class="chip volt">Gemini Enterprise Agent Platform</span>
+        <span class="chip">GitHub Actions · Foundry runs</span>
+        <span class="chip">Cloud Build configuration</span>
       </div>
     </div>
     <div class="dcol">
-      <h4>Snaptapp-built</h4>
+      <h4>Telemetry configuration</h4>
       <div class="chips">
-        <span class="chip"><code>agent-go</code></span><span class="chip">DDM-4</span>
-        <span class="chip">Fact Foundry</span><span class="chip">Fact Ombudsman</span>
-        <span class="chip">SFT export</span><span class="chip">Flutter client</span>
+        <span class="chip">Cloud Logging → BigQuery</span>
+        <span class="chip">Cloud Storage completions</span>
+        <span class="chip">Optional Cloud Trace exporter</span>
       </div>
     </div>
   </div>
 
   <div class="data-note">
     <span class="dn-tag">Data boundary</span>
-    <p>Canonical profiles, leaderboards, and server-authoritative match histories live in Cloud Firestore. Player answers are not used to train Snaptapp's own models.</p>
+    <p>Cloud Firestore stores player profiles, standings, and the canonical fact bank. The fine-tuning exporter uses audited fact records.</p>
   </div>
 
   <div class="roadmap">
     <div class="rm-head">
       <h3>24-month Google Cloud scale plan</h3>
-      <span>four phases · one studio pipeline</span>
     </div>
     <div class="timeline">
       <div class="phase">
         <div class="m">MONTHS 0–6</div>
         <h4>Launch &amp; scale</h4>
-        <p>Open public custom-topic packs on Gemini Decision-1 and Gemini 3.5 Flash Lite with Search grounding across web, iOS, and Android.</p>
+        <p>Use Google Cloud credits to open search-grounded custom topics to web players. Extend access as mobile builds launch.</p>
       </div>
       <div class="phase">
         <div class="m">MONTHS 6–12</div>
         <h4>Foundry throughput</h4>
-        <p>Higher nightly crawl, audit, and dispute-arbitration volume with Gemini 3.8 Flash.</p>
+        <p>Increase crawl and audit capacity. Evaluate Gemini 4 Hydrogen for offline fact verification.</p>
       </div>
       <div class="phase">
         <div class="m">MONTHS 12–18</div>
         <h4>Continuous tuning</h4>
-        <p>Gemini SFT and Gemma 2 9B evaluation jobs on a fixed cadence, behind the same 7-metric gate.</p>
+        <p>Run Gemini fine-tuning and evaluate Gemma 2 9B adapters using the seven model quality metrics.</p>
       </div>
       <div class="phase">
         <div class="m">MONTHS 18–24</div>
