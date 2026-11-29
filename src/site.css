@@ -1165,6 +1165,18 @@ samp {
   .cookie-banner__status { grid-column: 1 / -1; }
 }
 
+/* Keep consent controls in document flow on narrow phones so they cannot
+   cover homepage content, including the hero helper link. */
+@media (max-width: 40rem) {
+  .cookie-banner,
+  .cookie-reopen {
+    position: static;
+  }
+  .cookie-reopen {
+    margin: var(--ds-arena-space-4);
+  }
+}
+
 /* Admin tools */
 .admin-narrow { max-width: calc(var(--ds-arena-space-7) * 8); }
 .admin-form { display: grid; gap: var(--ds-arena-space-4); margin-block: var(--ds-arena-space-5); }
