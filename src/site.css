@@ -7,6 +7,14 @@
   box-sizing: border-box;
 }
 
+/* Brand cyan comes from the Snaptapp mark's own gradient
+   (public/assets/img/snaptapp-mark.svg). The Arena design system ships no
+   cyan token, so this single value is carried here for the hero's ambient
+   glow; every other color in this file is a design-system token. */
+:root {
+  --snaptapp-brand-cyan: #22d3ee;
+}
+
 html {
   scroll-behavior: smooth;
   scroll-padding-top: calc(var(--ds-arena-space-7) + var(--ds-arena-space-5));
@@ -24,14 +32,37 @@ body {
   text-rendering: optimizeLegibility;
 }
 
+/* Hero and page headers carry the share-card background: the game's
+   near-black base with soft cyan, lime and purple ambient glows, and the
+   dot grid sitting on top of them. */
 .hero,
 .page-head {
-  background-color: var(--ds-arena-color-surface-raised);
-  background-image: radial-gradient(
-    var(--ds-arena-color-border) calc(var(--ds-arena-space-1) / 4),
-    transparent calc(var(--ds-arena-space-1) / 4)
-  );
-  background-size: var(--ds-arena-space-4) var(--ds-arena-space-4);
+  background-color: var(--ds-arena-color-bg);
+  background-image:
+    radial-gradient(
+      var(--ds-arena-color-border) calc(var(--ds-arena-space-1) / 4),
+      transparent calc(var(--ds-arena-space-1) / 4)
+    ),
+    radial-gradient(
+      calc(var(--ds-arena-space-7) * 16) calc(var(--ds-arena-space-7) * 10) at top left,
+      color-mix(in srgb, var(--snaptapp-brand-cyan) 22%, transparent),
+      transparent 60%
+    ),
+    radial-gradient(
+      calc(var(--ds-arena-space-7) * 13) calc(var(--ds-arena-space-7) * 9) at top right,
+      color-mix(in srgb, var(--ds-arena-color-lime) 16%, transparent),
+      transparent 62%
+    ),
+    radial-gradient(
+      calc(var(--ds-arena-space-7) * 15) calc(var(--ds-arena-space-7) * 10) at bottom,
+      color-mix(in srgb, var(--ds-arena-color-purple) 16%, transparent),
+      transparent 66%
+    );
+  background-size:
+    var(--ds-arena-space-4) var(--ds-arena-space-4),
+    auto,
+    auto,
+    auto;
 }
 
 .section {
