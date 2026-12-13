@@ -6,8 +6,9 @@ build step, no framework, no extra npm dependencies. Pages come from the Asset
 Worker. A small `main` script (`src/index.ts`) handles `/mcp`, `/api/health`,
 and agent OAuth routes.
 
-This is a **separate Worker** from the More or Less game worker at the repo root
-(`../wrangler.jsonc`). Deploying one never touches the other.
+This is a **separate Worker** from the More or Less game worker
+([`snaptapp/more-or-less`](https://github.com/snaptapp/more-or-less), configured by
+`cloudflare.config.ts`). Deploying one never touches the other.
 
 ```text
 snaptapp-site/
