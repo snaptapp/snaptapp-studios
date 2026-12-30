@@ -1,0 +1,14 @@
+.ds-icon {
+  display: inline-block;
+  flex: none;
+  width: var(--icon-md);
+  height: var(--icon-md);
+  background-color: currentColor;
+  mask-image: var(--ds-icon-source);
+  mask-size: contain;
+  mask-repeat: no-repeat;
+  mask-position: center;
+  vertical-align: middle;
+}
+.ds-icon--sm { width: var(--icon-sm); height: var(--icon-sm); }
+.ds-icon--lg { width: var(--ds-arena-space-6); height: var(--ds-arena-space-6); }

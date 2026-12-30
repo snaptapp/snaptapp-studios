@@ -9,89 +9,129 @@ Token reference for **More Or Less Design System**. Use utility classes and CSS 
 
 ## Colors
 
-Apply with any color utility: `bg-<name>`, `text-<name>`, `border-<name>`, `ring-<name>`, `divide-<name>`, etc.
+Reference via `var(--name)` in inline styles or CSS.
 
-| Name | CSS variable |
-|---|---|
-| `ds-arena-color-bg` | `--ds-arena-color-bg` |
-| `ds-arena-color-surface` | `--ds-arena-color-surface` |
-| `ds-arena-color-surface-raised` | `--ds-arena-color-surface-raised` |
-| `ds-arena-color-surface-sunken` | `--ds-arena-color-surface-sunken` |
-| `ds-arena-color-border` | `--ds-arena-color-border` |
-| `ds-arena-color-border-strong` | `--ds-arena-color-border-strong` |
-| `ds-arena-color-lime` | `--ds-arena-color-lime` |
-| `ds-arena-color-lime-dim` | `--ds-arena-color-lime-dim` |
-| `ds-arena-color-lime-soft` | `--ds-arena-color-lime-soft` |
-| `ds-arena-color-red` | `--ds-arena-color-red` |
-| `ds-arena-color-red-dim` | `--ds-arena-color-red-dim` |
-| `ds-arena-color-red-soft` | `--ds-arena-color-red-soft` |
-| `ds-arena-color-purple` | `--ds-arena-color-purple` |
-| `ds-arena-color-purple-dim` | `--ds-arena-color-purple-dim` |
-| `ds-arena-color-purple-soft` | `--ds-arena-color-purple-soft` |
-| `ds-arena-color-amber` | `--ds-arena-color-amber` |
-| `ds-arena-color-amber-dim` | `--ds-arena-color-amber-dim` |
-| `ds-arena-color-amber-soft` | `--ds-arena-color-amber-soft` |
-| `ds-arena-color-primary-foreground` | `--ds-arena-color-primary-foreground` |
-| `ds-arena-color-danger-foreground` | `--ds-arena-color-danger-foreground` |
+| CSS variable |
+|---|
+| `--canvas` |
+| `--surface` |
+| `--surface-card` |
+| `--border` |
+| `--volt` |
+| `--purple` |
+| `--red` |
+| `--amber` |
+| `--streak-orange` |
+| `--on-volt` |
+| `--on-red` |
+| `--volt-dark` |
+| `--purple-dark` |
+| `--red-dark` |
+| `--amber-dark` |
+| `--purple-tint` |
+| `--streak-orange-dark` |
+| `--volt-glow` |
+| `--purple-glow` |
+| `--red-glow` |
+| `--amber-glow` |
+| `--streak-glow` |
+| `--carbon-950` |
+| `--carbon-900` |
+| `--carbon-850` |
+| `--carbon-700` |
+| `--carbon-600` |
+| `--olive-low` |
+| `--olive` |
+| `--olive-high` |
+| `--olive-pill` |
+| `--olive-muted` |
+| `--olive-ink` |
+| `--olive-hint` |
+| `--divider` |
+| `--strikeout` |
+| `--error-container` |
+| `--border-default` |
+| `--border-focus` |
+| `--border-selected` |
+| `--border-strong` |
+| `--ds-arena-color-surface-sunken` |
+| `--ds-arena-color-border-strong` |
+| `--ds-arena-color-lime-dim` |
+| `--ds-arena-color-lime-soft` |
+| `--ds-arena-color-red-dim` |
+| `--ds-arena-color-red-soft` |
+| `--ds-arena-color-purple` |
+| `--ds-arena-color-purple-dim` |
+| `--ds-arena-color-purple-soft` |
+| `--ds-arena-color-amber-dim` |
+| `--ds-arena-color-amber-soft` |
 
 ## Typography
 
-Typography classes (`font-*` for families, `text-*` for sizes):
+Reference via `var(--name)` in inline styles or CSS.
 
-| Class | CSS variable |
-|---|---|
-| — | `--ds-arena-color-text` |
-| — | `--ds-arena-color-text-muted` |
-| — | `--ds-arena-color-text-inverse` |
-| — | `--ds-arena-font-display` |
-| — | `--ds-arena-font-body` |
-| — | `--ds-arena-font-mono` |
-| — | `--ds-arena-text-display` |
-| — | `--ds-arena-text-xl` |
-| — | `--ds-arena-text-lg` |
-| — | `--ds-arena-text-md` |
-| — | `--ds-arena-text-sm` |
-| — | `--ds-arena-text-xs` |
+| CSS variable |
+|---|
+| `--text` |
+| `--text-secondary` |
+| `--text-muted` |
+| `--purple-text` |
+| `--font-display` |
+| `--font-brand` |
+| `--font-sans` |
+| `--font-mono` |
+| `--ds-arena-text-display` |
+| `--ds-arena-text-xl` |
+| `--ds-arena-text-lg` |
+| `--ds-arena-text-md` |
+| `--ds-arena-text-sm` |
+| `--ds-arena-text-xs` |
+| `--ds-arena-text-answer` |
+| `--ds-arena-text-stat` |
+| `--ds-arena-text-line` |
 
 ## Spacing
 
-Apply with any spacing utility: `p-<name>`, `m-<name>`, `gap-<name>`, `space-<name>`, `w-<name>`, `h-<name>`, etc.
+Reference via `var(--name)` in inline styles or CSS.
 
-| Name | CSS variable |
-|---|---|
-| — | `--ds-arena-space-1` |
-| — | `--ds-arena-space-2` |
-| — | `--ds-arena-space-3` |
-| — | `--ds-arena-space-4` |
-| — | `--ds-arena-space-5` |
-| — | `--ds-arena-space-6` |
-| — | `--ds-arena-space-7` |
+| CSS variable |
+|---|
+| `--space-xs` |
+| `--space-sm` |
+| `--space-md` |
+| `--space-lg` |
+| `--space-xl` |
+| `--ds-arena-space-3` |
+| `--ds-arena-space-7` |
 
 ## Border Radius
 
-Border-radius classes:
+Reference via `var(--name)` in inline styles or CSS.
 
-| Class | CSS variable |
-|---|---|
-| — | `--ds-arena-radius-sm` |
-| — | `--ds-arena-radius-md` |
-| — | `--ds-arena-radius-lg` |
-| — | `--ds-arena-radius-xl` |
-| — | `--ds-arena-radius-pill` |
+| CSS variable |
+|---|
+| `--radius-sm` |
+| `--radius-tactile` |
+| `--radius-md` |
+| `--radius-lg` |
+| `--radius-xl` |
+| `--radius-full` |
 
 ## Shadows
 
-Box-shadow classes:
+Reference via `var(--name)` in inline styles or CSS.
 
-| Class | CSS variable |
-|---|---|
-| — | `--ds-arena-shadow-press-lime` |
-| — | `--ds-arena-shadow-press-red` |
-| — | `--ds-arena-shadow-press-purple` |
-| — | `--ds-arena-shadow-press-amber` |
-| — | `--ds-arena-shadow-glow-lime` |
-| — | `--ds-arena-shadow-glow-purple` |
-| — | `--ds-arena-shadow-card` |
+| CSS variable |
+|---|
+| `--shadow-card` |
+| `--shadow-select-volt` |
+| `--shadow-select-purple` |
+| `--shadow-select-red` |
+| `--shadow-urgent` |
+| `--ds-arena-shadow-press-lime` |
+| `--ds-arena-shadow-press-red` |
+| `--ds-arena-shadow-press-purple` |
+| `--ds-arena-shadow-press-amber` |
 
 ## Other
 
@@ -99,13 +139,34 @@ Reference via `var(--name)` in inline styles or CSS.
 
 | CSS variable |
 |---|
+| `--pedal-height` |
+| `--pedal-skip-height` |
+| `--pedal-lift` |
+| `--button-bevel` |
+| `--button-height` |
+| `--tach-height` |
+| `--topbar-height` |
+| `--nav-height` |
+| `--icon-md` |
+| `--icon-sm` |
+| `--opacity-disabled` |
+| `--opacity-mesh` |
+| `--duration-press` |
+| `--duration-release` |
+| `--duration-select` |
+| `--duration-pill` |
+| `--duration-nav` |
+| `--duration-verdict` |
+| `--duration-thump` |
 | `--ds-arena-tracking-label` |
-| `--ds-arena-duration-fast` |
 | `--ds-arena-ease-out` |
-| `--app-snap` |
-| `--app-settle` |
-| `--app-hairline` |
-| `--app-hairline-strong` |
+| `--ds-arena-control-sm` |
+| `--ds-arena-control-lg` |
+| `--ds-arena-topic-height` |
+| `--ds-arena-rank-size` |
+| `--ds-arena-display-weight` |
+| `--ds-arena-mesh-pitch` |
+| `--ds-arena-mesh-dot` |
 
 
 

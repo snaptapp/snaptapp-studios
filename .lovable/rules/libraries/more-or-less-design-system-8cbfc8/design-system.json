@@ -2,26 +2,184 @@
   "meta": {
     "name": "More Or Less Design System",
     "package": "@ws-379cae16210c2fefdfa6/8806c3d0-8207-4d84-8d42-4534b6b552ef",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "framework": "react",
-    "css_framework": "tailwind",
-    "starter_template": "custom_design_system_tailwind",
+    "css_framework": "css-variables",
+    "starter_template": "custom_design_system",
     "theme_files": [
-      "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css",
-      "src/styles.css"
+      "src/design-system/theme/brand-tokens.css",
+      "src/design-system/theme/arena.css"
     ],
     "source_type": "local",
     "source_manifest": {
-      "#enrichment": "fb891a1b2eeca89283e6a0ca8507ecb621dd61e0d8eb1dd1b82f9b95128d6791",
+      "#enrichment": "3df38853dc49e3b10d2f300d293b786b81c6cc3857d5d892ebdc854ee384ff87",
+      ".dsignore": "7f594de363346ed97b63ddb709409902",
       ".gitignore": "90929933d242e01ff18af40f618a037e",
+      ".lovable/meta.yaml": "d1f4edf35a22268edbfbdaca9f21c0f1",
+      ".lovable/north-star/north-star.md": "7643fa4f50e82b41bf0f03ab5b2cefcf",
       ".lovable/plan/more-or-less-design-mockup-app-2026-08-30.md": "9e56cd43e0d4014f45b74cb143ce56b3",
-      "README.md": "d19675c449605f23c7cfa133c69b398b",
+      ".lovable/sources.yaml": "d3804e380bd466fef6fda637c5bf9dca",
+      ".lovable/system.md": "94ba230cbeca940e9f7b4c372b160496",
+      "AGENTS.md": "4d2d615a3724c86908d01fbe963f5bf3",
+      "README.md": "0615f69a16353c0a6f2e78c37bb3b96c",
       "bunfig.toml": "25f4c8696b22b0943db7191e0cdf7942",
+      "design-system/README.md": "60d1a37727cf7e06cf6d498e6080a492",
+      "design-system/assets/icons/README.md": "41b53197d35c73190552d57c6903f235",
+      "design-system/assets/icons/back.svg": "129dc9853a3216e820ef3e08cd8c2d3a",
+      "design-system/assets/icons/bolt.svg": "6b1748232ce36ac830f8f68c46e53089",
+      "design-system/assets/icons/calendar.svg": "c825bb062e103e644526728ac62e6042",
+      "design-system/assets/icons/check.svg": "ce9fd4acbe8c0d79cc6bbfb160091cbe",
+      "design-system/assets/icons/chevronRight.svg": "433c40ff50fd47edaa5e5c562bb93b43",
+      "design-system/assets/icons/close.svg": "9ff5cb865b6209a222e8542caefe3526",
+      "design-system/assets/icons/contrast.svg": "bf102abdf9644ca04baa64dfee73d5a7",
+      "design-system/assets/icons/copy.svg": "a395d7eaa857be85121c1fc9083535e2",
+      "design-system/assets/icons/cutthroat.svg": "800db0510f87dc1cc48f6c30fba36020",
+      "design-system/assets/icons/deck.svg": "e9a2c1fa9277d374b8c1677b150e47e4",
+      "design-system/assets/icons/duel.svg": "08aad2a6057fc72a3bba74b4b12c0d76",
+      "design-system/assets/icons/edit.svg": "b6129257605d10e34c6f794603d3e102",
+      "design-system/assets/icons/email.svg": "0aa280bf0a6dc88b4ee3de60fcf2adcf",
+      "design-system/assets/icons/error.svg": "42aa7ec604121b108322c91198856edd",
+      "design-system/assets/icons/flag.svg": "3dd2fc39483bf854880c98b106b83129",
+      "design-system/assets/icons/flame.svg": "161b26ecf8eb59d727916efa18104c72",
+      "design-system/assets/icons/forward.svg": "7b44e1a0a06e7ba52a6efe6a1cb8b166",
+      "design-system/assets/icons/gift.svg": "aa39cff863a8499bb750590a8e501704",
+      "design-system/assets/icons/heart.svg": "58534f7b5eb65d17f44277e867b78e5e",
+      "design-system/assets/icons/history.svg": "e91eef1cc62346a01efea2c487255a2d",
+      "design-system/assets/icons/info.svg": "2d8357f400fe214fcefde33a5cd8818a",
+      "design-system/assets/icons/keyboard.svg": "008d6781d911a76694908e0f2ff7ffd3",
+      "design-system/assets/icons/lock.svg": "ebb5e2f09f5d95b7ff4ca409ce45403c",
+      "design-system/assets/icons/mic.svg": "8602a043fe6ae9628c56ef4cfa86936a",
+      "design-system/assets/icons/motionOff.svg": "71736ba4395089579f46b50f75d7fdd3",
+      "design-system/assets/icons/music.svg": "25ce0ff05bfc1b7245c4eaba36d3b766",
+      "design-system/assets/icons/musicOff.svg": "6df938ecc2951c664ab683772659b4bf",
+      "design-system/assets/icons/mute.svg": "ce3a988a150156733120120c445e3af5",
+      "design-system/assets/icons/notifications.svg": "9c6203b0bf3ee064d6d5822bc24babb3",
+      "design-system/assets/icons/party.svg": "1cfaa1d69ef5e87cd84f0859d37d5c13",
+      "design-system/assets/icons/partyPopper.svg": "79e67fb8103d9cd93d95a888172d30e9",
+      "design-system/assets/icons/people.svg": "dc24c48e5046bce07aa1469938220d2c",
+      "design-system/assets/icons/person.svg": "d7e967584a68183623b53478e0285721",
+      "design-system/assets/icons/personAdd.svg": "58578a8cf246803cd9787e99ab3fe412",
+      "design-system/assets/icons/play.svg": "f58e5839678d0231ed51f1361db79b7c",
+      "design-system/assets/icons/profile.svg": "d7e967584a68183623b53478e0285721",
+      "design-system/assets/icons/replay.svg": "a5f30c0f0d7d3827fc1226b132c20ece",
+      "design-system/assets/icons/school.svg": "98dbd89fcf5479fda28196c08a02282a",
+      "design-system/assets/icons/screenReader.svg": "ac98d5a00babd4f45a6d83dc0b152131",
+      "design-system/assets/icons/search.svg": "212ba0dc865245a976618488c5c6db8d",
+      "design-system/assets/icons/settings.svg": "44f497b4fd7994e6a4a5b8ea943ca3d2",
+      "design-system/assets/icons/share.svg": "4765c724faf8244ff6c5ea06e60def01",
+      "design-system/assets/icons/shield.svg": "90b34d983f8bf117c47df8746e7494b0",
+      "design-system/assets/icons/soundOff.svg": "67be9c9e258531a868bb96434d0c1d4b",
+      "design-system/assets/icons/soundOn.svg": "6b8b490d18206d30a9f71e576790f0a5",
+      "design-system/assets/icons/textSize.svg": "1e9c1e3940678dacb83a60793acfef70",
+      "design-system/assets/icons/timer.svg": "fe66c209230c6ed236293d7a8b86bf48",
+      "design-system/assets/icons/trending.svg": "ba1f49b9dca058874246fdd3596e4ff4",
+      "design-system/assets/icons/trophy.svg": "301cb86918104004cd1f409df3d4e9be",
+      "design-system/assets/icons/unmute.svg": "619ed4bb588b2948a72f385031ebfc10",
+      "design-system/assets/icons/vault.svg": "cf3256ee1c092e6a6983b9e65db7ec9b",
+      "design-system/assets/icons/verified.svg": "c4b8785b284e4d95285a3513ca3ce093",
+      "design-system/assets/icons/vibration.svg": "e86fa05c53688e01d3a68a689e1f2b3c",
+      "design-system/assets/icons/visibility.svg": "af53d3b4c564d8a3a7189c1758595c94",
+      "design-system/assets/icons/visibilityOff.svg": "c4014b291a57e67064b9b4b1c4135c8e",
+      "design-system/assets/icons/warning.svg": "4d9d82fffdafbcbe37dca6964869f52c",
+      "design-system/assets/logos/README.md": "225919ff566e587b67b0deab05efb26d",
+      "design-system/assets/logos/app-icon-512.png": "651fd6fcde2ed0e5f42db96df45ef8af",
+      "design-system/assets/logos/more-or-less-icon.png": "4fa7b8d4bfab7200364d0285a9a8e0c0",
+      "design-system/assets/logos/snaptapp-mark.svg": "305f100c76da3261f19121432f3e57ee",
+      "design-system/brand-book.md": "130ef92ce720b716a6afed662b08e80c",
+      "design-system/components/ActionPedal/README.md": "8d5d71ebdb4689d8f43b12cec58aca2d",
+      "design-system/components/ActionPedal/preview.html": "2fc1df4801b0923ce7dae8ad4159925b",
+      "design-system/components/ArcadeSkins/README.md": "4cac7f61463f1807c3969398359e97fa",
+      "design-system/components/ArcadeSkins/preview.html": "0ac5d24e18dbab1f68fdca48bc283dbb",
+      "design-system/components/Badge/README.md": "2bae6bf244aa90ae367b08a0b04715e0",
+      "design-system/components/Badge/preview.html": "1b5104c703ef4ba25466d8e7e2fe039b",
+      "design-system/components/BottomNavBar/README.md": "a16f7f032f9d321d6b4c8798254809dd",
+      "design-system/components/BottomNavBar/preview.html": "0ce8577612035c95907720359b866854",
+      "design-system/components/CarbonBackground/README.md": "39a262801cee0693fa950c2a5416899f",
+      "design-system/components/CarbonBackground/preview.html": "cb1102b281fe06588e10021f6178f8e6",
+      "design-system/components/ClaimCard/README.md": "0414773646903e75a906762179bd133e",
+      "design-system/components/ClaimCard/preview.html": "b024b5ede372b7ff28e859117413fddf",
+      "design-system/components/Cover/preview.html": "45016ffe56fc16558e19f078715107fd",
+      "design-system/components/DailyChallengeCard/README.md": "bf3d6d13f9cd79f2ae6db49b41413406",
+      "design-system/components/DailyChallengeCard/preview.html": "cb34beb8624b50e59fded119b1ed006d",
+      "design-system/components/DesktopSidebar/README.md": "c3ad1fe751ab0e68da222e366a2d62d5",
+      "design-system/components/DesktopSidebar/preview.html": "d36ea34d149113ce6eac213178250c1f",
+      "design-system/components/DisconnectModal/README.md": "dbbd6cca54d458d4f6e171fb4808de87",
+      "design-system/components/DisconnectModal/preview.html": "80b31bb21b73e94dd3af69abd09351aa",
+      "design-system/components/DisputeFactDialog/README.md": "5dd248d21e3934e6cb4ef4b15e613fe3",
+      "design-system/components/DisputeFactDialog/preview.html": "e4c74d6ec4d89a8f1a2f3ed7baa6f808",
+      "design-system/components/DuelCards/README.md": "80a1afc25959175332593f2959366375",
+      "design-system/components/DuelCards/preview.html": "e2100136de89739c9c7ac23b89abddb0",
+      "design-system/components/EmptyStates/README.md": "41a5afe6f1007d2af0294915a6840094",
+      "design-system/components/EmptyStates/preview.html": "94cf753806296f05ec461f77db83ec94",
+      "design-system/components/FormControls/README.md": "e429ea7f28401402125f2f3e44d8fc57",
+      "design-system/components/FormControls/preview.html": "50cd80b0a4aae6845e5ffccfe72c07c2",
+      "design-system/components/HeaderControls/README.md": "b94803572c2670ca397d03cca6496000",
+      "design-system/components/HeaderControls/preview.html": "0cf5910b321565550d05eef0faa34b53",
+      "design-system/components/LeaderboardSheet/README.md": "7dfc7ae342e10a1a6aea444f73a54cf6",
+      "design-system/components/LeaderboardSheet/preview.html": "b8a972487bed6c1576fccfddfb53b77d",
+      "design-system/components/LockedStore/README.md": "74a3a252e331f963ec84a25cbd10253b",
+      "design-system/components/LockedStore/preview.html": "8fc78d59c0be91b561e21e65e553a8cd",
+      "design-system/components/ModeCard/README.md": "33f75623030aa89144987f569058d341",
+      "design-system/components/ModeCard/preview.html": "e8154ca0f822979edd9ae1597e588fdc",
+      "design-system/components/MotionEffects/README.md": "f0510f0bbe32662fde3005693c1a40b1",
+      "design-system/components/MotionEffects/preview.html": "24a1647914b2ab38ee5bc49ac0cc34d7",
+      "design-system/components/PacePillGroup/README.md": "3ede5103909c0bb9d3607a74467ab146",
+      "design-system/components/PacePillGroup/preview.html": "361e740078ab69671e208646e055ee15",
+      "design-system/components/PerfectGameBanner/README.md": "9cbcc9f3b7d13c394739d32ae1314c1e",
+      "design-system/components/PerfectGameBanner/preview.html": "7253330d258b32b46b87d39a43a815f0",
+      "design-system/components/PlayerRosterStrip/README.md": "8fae7b3420ae6707eafe360f42da5798",
+      "design-system/components/PlayerRosterStrip/preview.html": "72577473968c5eac428d87b3b88c4664",
+      "design-system/components/ProfileSkeleton/README.md": "ba556fbe0838ca0a72d3474a95209acc",
+      "design-system/components/ProfileSkeleton/preview.html": "039361d50a1ecfdd465e942415b73880",
+      "design-system/components/ProfileStatsModal/README.md": "86bc9042652e3f6197a506db87bf957a",
+      "design-system/components/ProfileStatsModal/preview.html": "2f8f2b5a07a68951213c41815a636462",
+      "design-system/components/QuitMatchDialog/README.md": "ebb11e04b5d4713ecacc703d96154020",
+      "design-system/components/QuitMatchDialog/preview.html": "c3c999383b3a1549c90db2da503276c4",
+      "design-system/components/RoundChoicePedals/README.md": "6b7ae445f8c51a80974acda73eed95f5",
+      "design-system/components/RoundChoicePedals/preview.html": "f57f35c60b3a88c4144be8a3d95119ab",
+      "design-system/components/RoundPlayLayout/README.md": "0cc49723adaa39779a58b37765aec89a",
+      "design-system/components/RoundPlayLayout/preview.html": "6a7ff559fcb7e3a5e239fbc1e921c54d",
+      "design-system/components/StadiumTelemetryPane/README.md": "759b53675c6677dbc35ceb88c0dbe89f",
+      "design-system/components/StadiumTelemetryPane/preview.html": "7f07a86ed2e6650137124407655a4224",
+      "design-system/components/StatHeroDisplay/README.md": "4630cd4b0087d3fb7d8a11846a422e5c",
+      "design-system/components/StatHeroDisplay/preview.html": "0410604e55fc9155379e9fe54fb0b5a1",
+      "design-system/components/SystemNotices/README.md": "a4777ee0ed4666cd0c080b3dbb7cc3f0",
+      "design-system/components/SystemNotices/preview.html": "9c24e79d5e0a32ddfbdad598689fba97",
+      "design-system/components/TachometerCountdown/README.md": "433859c8e41bbca8a82888bb533eedf5",
+      "design-system/components/TachometerCountdown/preview.html": "678cd4599c0353824249fc4f8955393f",
+      "design-system/components/TactileButton/README.md": "ebb4fa447ab5cc1924a8597ea732528e",
+      "design-system/components/TactileButton/preview.html": "43b7a72cb0de65ab8870f3136f9b2390",
+      "design-system/components/TimerSyncedGlow/README.md": "c15b49c3c5b99d8831c8a753f3cad68d",
+      "design-system/components/TimerSyncedGlow/preview.html": "54cb903671fb242f2e3e633543389748",
+      "design-system/components/VerdictBanner/README.md": "a53f2534733a1a253cd69a669d8791cf",
+      "design-system/components/VerdictBanner/preview.html": "c7852e1f81b85e07f3fb059fd23ea5c0",
+      "design-system/components/VersusBattleShade/README.md": "4c7bd59fde8986bd84b6b8beef286d95",
+      "design-system/components/VersusBattleShade/preview.html": "add4096ba859d6e4aa94769c2aaa865b",
+      "design-system/components/VersusChallengeDialog/README.md": "8416a97be84252ff2e3550f1973619c4",
+      "design-system/components/VersusChallengeDialog/preview.html": "ff4c4c0fa320b622a6999e1b982ace00",
+      "design-system/components/VersusSetup/README.md": "2c1b51dd965ad5e926971a709d5251a6",
+      "design-system/components/VersusSetup/preview.html": "52e4bf4fb42ec22b2856f0a33e0c488f",
+      "design-system/components/VersusShareCard/README.md": "a78e2d28ea6a02eaef0e9987be1e3af5",
+      "design-system/components/VersusShareCard/preview.html": "5d303a2727f0876a8577d16927cd3aa8",
+      "design-system/components/Wordmark/README.md": "642b376ad9b32aae1c573bcd84a74581",
+      "design-system/components/Wordmark/preview.html": "3eb0cc493948d77dab22743163ba9419",
+      "design-system/components/bundle.css": "61ca56ad0f28843f2daa9352a68d4dc0",
+      "design-system/fonts/Anton-Regular.ttf": "da0af4e9427ac8ddcac1a4eb0fb06f69",
+      "design-system/fonts/BebasNeue-Regular.ttf": "4290ea77f18e51028fc4eb0b77136e7e",
+      "design-system/fonts/JetBrainsMono-Variable.ttf": "4d05bb0e4a6903fc39fac52353f8e3d9",
+      "design-system/fonts/PlusJakartaSans-Variable.ttf": "6b68a2205325ea49b65af07e4061f320",
+      "design-system/index.html": "aee49f81aaeb24bf4c395f2040df81de",
+      "design-system/promo-video.md": "bbd8db918c6f0fa1b1fae4c04b576e43",
+      "design-system/scripts/build.mjs": "785901d1e5d9854f0c8129b48c65e1ef",
+      "design-system/tokens/tokens-studio.json": "f13a623fe995d93ebae77a61bcdbe0a3",
+      "design-system/tokens/tokens.css": "23320c34184491667bc248825bb5c13e",
+      "design-system/tokens/tokens.json": "60541cccd163aef507dcf1355c10ca33",
       "eslint.config.js": "07a67437fb1a45ab36d6de0145ff09de",
+      "figma_tokens.json": "5aa2ca94fd7f8a93450a13fdcfd22c7f",
       "flutter/arena_kit/README.md": "ad816044790551d91790f13ceab6b504",
       "flutter/arena_kit/arena_badge.dart": "dfb9b5a2195d125580ab2550dcf166d5",
       "flutter/arena_kit/arena_breakpoints.dart": "a3440c3dd65e62405eebfbab8270f476",
-      "flutter/arena_kit/arena_button.dart": "d727f49dec8595b2002acb0604fc8677",
+      "flutter/arena_kit/arena_button.dart": "66b8ca34065bcd7b917884e1ea66d906",
       "flutter/arena_kit/arena_card.dart": "8771834d21cb6d0bff3b1dbadd135642",
       "flutter/arena_kit/arena_choice_buttons.dart": "1f9afa322499bf4c47288a3367c8af78",
       "flutter/arena_kit/arena_empty_state.dart": "316e7af3c6cdf612e55fe1f1f2678d88",
@@ -31,55 +189,134 @@
       "flutter/arena_kit/arena_shot_clock.dart": "5f0e0a1f7bec09ad5dfe12ee68c552f3",
       "flutter/arena_kit/arena_stat_tile.dart": "d58267f8f16728f0c3475fb0eb59c7a4",
       "flutter/arena_kit/arena_tone.dart": "8b3bc8184973179b5710bcec55149398",
-      "lovable.toml": "d41d8cd98f00b204e9800998ecf8427e",
+      "lovable.toml": "9636c1bf32f9901bfba4eabb92981217",
       "mockupPreviewPlugin.ts": "08be2d15337c9b4145cc506cdf63a04e",
-      "package.json": "6110ae7101c87f01bc7fafdbd90315be",
+      "package.json": "0c52c528b75112e59b8a00d92ca88725",
       "public/favicon.png": "232c2a3cdc0fb039bfd50158e7008b62",
-      "roadmap.md": "d2ed3b9dd125f2f326848adc478c0e67",
+      "roadmap.md": "c1f9c5331337b8069a4d923195e866f9",
       "src/assets/accent-burst.png": "66f9d8afb20abc6ec5b617fae781cea2",
       "src/assets/backdrop-grid.jpg": "cb95911b318e8bc9dc0ce3da6e4ef0a5",
       "src/assets/daily-deep-sea.jpg": "ee4fbc81cff704d1dc48524cc9a7fac5",
+      "src/assets/fonts/Anton-Regular.ttf": "da0af4e9427ac8ddcac1a4eb0fb06f69",
+      "src/assets/fonts/BebasNeue-Regular.ttf": "4290ea77f18e51028fc4eb0b77136e7e",
+      "src/assets/fonts/JetBrainsMono-Variable.ttf": "4d05bb0e4a6903fc39fac52353f8e3d9",
+      "src/assets/fonts/PlusJakartaSans-Variable.ttf": "6b68a2205325ea49b65af07e4061f320",
+      "src/assets/icons/back.svg": "129dc9853a3216e820ef3e08cd8c2d3a",
+      "src/assets/icons/bolt.svg": "6b1748232ce36ac830f8f68c46e53089",
+      "src/assets/icons/calendar.svg": "c825bb062e103e644526728ac62e6042",
+      "src/assets/icons/check.svg": "ce9fd4acbe8c0d79cc6bbfb160091cbe",
+      "src/assets/icons/chevronRight.svg": "433c40ff50fd47edaa5e5c562bb93b43",
+      "src/assets/icons/close.svg": "9ff5cb865b6209a222e8542caefe3526",
+      "src/assets/icons/contrast.svg": "bf102abdf9644ca04baa64dfee73d5a7",
+      "src/assets/icons/copy.svg": "a395d7eaa857be85121c1fc9083535e2",
+      "src/assets/icons/cutthroat.svg": "800db0510f87dc1cc48f6c30fba36020",
+      "src/assets/icons/deck.svg": "e9a2c1fa9277d374b8c1677b150e47e4",
+      "src/assets/icons/duel.svg": "08aad2a6057fc72a3bba74b4b12c0d76",
+      "src/assets/icons/edit.svg": "b6129257605d10e34c6f794603d3e102",
+      "src/assets/icons/email.svg": "0aa280bf0a6dc88b4ee3de60fcf2adcf",
+      "src/assets/icons/error.svg": "42aa7ec604121b108322c91198856edd",
+      "src/assets/icons/flag.svg": "3dd2fc39483bf854880c98b106b83129",
+      "src/assets/icons/flame.svg": "161b26ecf8eb59d727916efa18104c72",
+      "src/assets/icons/forward.svg": "7b44e1a0a06e7ba52a6efe6a1cb8b166",
+      "src/assets/icons/gift.svg": "aa39cff863a8499bb750590a8e501704",
+      "src/assets/icons/heart.svg": "58534f7b5eb65d17f44277e867b78e5e",
+      "src/assets/icons/history.svg": "e91eef1cc62346a01efea2c487255a2d",
+      "src/assets/icons/info.svg": "2d8357f400fe214fcefde33a5cd8818a",
+      "src/assets/icons/keyboard.svg": "008d6781d911a76694908e0f2ff7ffd3",
+      "src/assets/icons/lock.svg": "ebb5e2f09f5d95b7ff4ca409ce45403c",
+      "src/assets/icons/mic.svg": "8602a043fe6ae9628c56ef4cfa86936a",
+      "src/assets/icons/motionOff.svg": "71736ba4395089579f46b50f75d7fdd3",
+      "src/assets/icons/music.svg": "25ce0ff05bfc1b7245c4eaba36d3b766",
+      "src/assets/icons/musicOff.svg": "6df938ecc2951c664ab683772659b4bf",
+      "src/assets/icons/mute.svg": "ce3a988a150156733120120c445e3af5",
+      "src/assets/icons/notifications.svg": "9c6203b0bf3ee064d6d5822bc24babb3",
+      "src/assets/icons/party.svg": "1cfaa1d69ef5e87cd84f0859d37d5c13",
+      "src/assets/icons/partyPopper.svg": "79e67fb8103d9cd93d95a888172d30e9",
+      "src/assets/icons/people.svg": "dc24c48e5046bce07aa1469938220d2c",
+      "src/assets/icons/person.svg": "d7e967584a68183623b53478e0285721",
+      "src/assets/icons/personAdd.svg": "58578a8cf246803cd9787e99ab3fe412",
+      "src/assets/icons/play.svg": "f58e5839678d0231ed51f1361db79b7c",
+      "src/assets/icons/profile.svg": "d7e967584a68183623b53478e0285721",
+      "src/assets/icons/replay.svg": "a5f30c0f0d7d3827fc1226b132c20ece",
+      "src/assets/icons/school.svg": "98dbd89fcf5479fda28196c08a02282a",
+      "src/assets/icons/screenReader.svg": "ac98d5a00babd4f45a6d83dc0b152131",
+      "src/assets/icons/search.svg": "212ba0dc865245a976618488c5c6db8d",
+      "src/assets/icons/settings.svg": "44f497b4fd7994e6a4a5b8ea943ca3d2",
+      "src/assets/icons/share.svg": "4765c724faf8244ff6c5ea06e60def01",
+      "src/assets/icons/shield.svg": "90b34d983f8bf117c47df8746e7494b0",
+      "src/assets/icons/soundOff.svg": "67be9c9e258531a868bb96434d0c1d4b",
+      "src/assets/icons/soundOn.svg": "6b8b490d18206d30a9f71e576790f0a5",
+      "src/assets/icons/textSize.svg": "1e9c1e3940678dacb83a60793acfef70",
+      "src/assets/icons/timer.svg": "fe66c209230c6ed236293d7a8b86bf48",
+      "src/assets/icons/trending.svg": "ba1f49b9dca058874246fdd3596e4ff4",
+      "src/assets/icons/trophy.svg": "301cb86918104004cd1f409df3d4e9be",
+      "src/assets/icons/unmute.svg": "619ed4bb588b2948a72f385031ebfc10",
+      "src/assets/icons/vault.svg": "cf3256ee1c092e6a6983b9e65db7ec9b",
+      "src/assets/icons/verified.svg": "c4b8785b284e4d95285a3513ca3ce093",
+      "src/assets/icons/vibration.svg": "e86fa05c53688e01d3a68a689e1f2b3c",
+      "src/assets/icons/visibility.svg": "af53d3b4c564d8a3a7189c1758595c94",
+      "src/assets/icons/visibilityOff.svg": "c4014b291a57e67064b9b4b1c4135c8e",
+      "src/assets/icons/warning.svg": "4d9d82fffdafbcbe37dca6964869f52c",
+      "src/assets/logos/app-icon-512.png": "651fd6fcde2ed0e5f42db96df45ef8af",
+      "src/assets/logos/more-or-less-icon.png": "4fa7b8d4bfab7200364d0285a9a8e0c0",
+      "src/assets/logos/snaptapp-mark.svg": "305f100c76da3261f19121432f3e57ee",
       "src/assets/tier-emblem.png": "5e669254d5ec03ffb24b225bb64f1029",
       "src/components/ArenaIcons.tsx": "905585a1fc04dc14a3e93c0bbf5d40d4",
-      "src/components/Bits.tsx": "02322014b712c36325fbff6bf0eb2f19",
-      "src/components/PhoneFrame.tsx": "374b6006844ef917a6576720beb127df",
-      "src/components/QaPanel.tsx": "8853347a77ef954621e39fca1f3ff4fa",
-      "src/design-system/more-or-less-admin-site-72d612/design-system/components/AnswerButton.tsx": "8b99a549e40dee3055e32572ab0d63a6",
-      "src/design-system/more-or-less-admin-site-72d612/design-system/components/Badge.tsx": "79094714fa58f28d5b2bc0b644994bd0",
-      "src/design-system/more-or-less-admin-site-72d612/design-system/components/Button.tsx": "b1a88c16e9f64505d1faf9293a52335b",
-      "src/design-system/more-or-less-admin-site-72d612/design-system/components/Card.tsx": "e33d4f2e1e5a0b463fae42d5d81a8d6f",
-      "src/design-system/more-or-less-admin-site-72d612/design-system/components/CodeInput.tsx": "d760fb6ff10098a8eaf904e3e8fd6258",
-      "src/design-system/more-or-less-admin-site-72d612/design-system/components/LeaderboardRow.tsx": "7c21d398bb0af1e3721e2ad0b445f80e",
-      "src/design-system/more-or-less-admin-site-72d612/design-system/components/NavBar.tsx": "7145ddb8d7c1bdeef0c3d3c2a35d3a1a",
-      "src/design-system/more-or-less-admin-site-72d612/design-system/components/ProgressBar.tsx": "2e51ac57b308b59f22d982d1f5680c7d",
-      "src/design-system/more-or-less-admin-site-72d612/design-system/components/ResultBanner.tsx": "9545828b58f936b86c4052537ab3a01b",
-      "src/design-system/more-or-less-admin-site-72d612/design-system/components/ShotClock.tsx": "f128af5d2726c0845f462b9a1d776686",
-      "src/design-system/more-or-less-admin-site-72d612/design-system/components/StatValue.tsx": "2f40fab873abcf38b490a31be62fff44",
-      "src/design-system/more-or-less-admin-site-72d612/design-system/components/TabBar.tsx": "0e3383dcbfc22384476d1e4e86cb2158",
-      "src/design-system/more-or-less-admin-site-72d612/design-system/components/TierRow.tsx": "e025b4fadf1565ed019ba0b6cf2cab1d",
-      "src/design-system/more-or-less-admin-site-72d612/design-system/components/TopicTile.tsx": "1cc7ef4da07b5bcaa7c8961985cf6f46",
-      "src/design-system/more-or-less-admin-site-72d612/design-system/lib/cn.ts": "fc78b362de4bd6a608937c7f5dc4f505",
-      "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css": "75883e77e33139e642424c3115cbcad6",
-      "src/design-system/more-or-less-admin-site-72d612/index.ts": "7378401878653203a992a825c8ea26d3",
+      "src/components/Bits.tsx": "499b65b6334fda03ff96047bbecd99c9",
+      "src/components/PhoneFrame.tsx": "15355121b1ab1ae3f4b807560f90cbbc",
+      "src/components/QaPanel.tsx": "b59576da535830b2761cb415d63ec4f1",
+      "src/design-system/components/AnswerButton.tsx": "2ea6cfb38e178c50474944fb65c9054c",
+      "src/design-system/components/Badge.tsx": "79094714fa58f28d5b2bc0b644994bd0",
+      "src/design-system/components/Button.tsx": "6488bab7e7b2896b88bbdb6b041dbd5c",
+      "src/design-system/components/Card.tsx": "ff929c53a84ae6687846c162719b2193",
+      "src/design-system/components/CodeInput.tsx": "ccd1bae49815f581730bfa617f92ed98",
+      "src/design-system/components/Icon.css": "69dbd0bb68077a9eed9e3527a6ec6ce3",
+      "src/design-system/components/Icon.tsx": "0ea476c407312f07a39b9b41c3e189b4",
+      "src/design-system/components/LeaderboardRow.tsx": "7c21d398bb0af1e3721e2ad0b445f80e",
+      "src/design-system/components/NavBar.tsx": "15275d554331ce9bf63fb33301e7b781",
+      "src/design-system/components/ProgressBar.tsx": "2e51ac57b308b59f22d982d1f5680c7d",
+      "src/design-system/components/ResultBanner.tsx": "9545828b58f936b86c4052537ab3a01b",
+      "src/design-system/components/ShotClock.tsx": "f128af5d2726c0845f462b9a1d776686",
+      "src/design-system/components/StatValue.tsx": "2f40fab873abcf38b490a31be62fff44",
+      "src/design-system/components/TabBar.tsx": "0e3383dcbfc22384476d1e4e86cb2158",
+      "src/design-system/components/TierRow.tsx": "e025b4fadf1565ed019ba0b6cf2cab1d",
+      "src/design-system/components/TopicTile.tsx": "1cc7ef4da07b5bcaa7c8961985cf6f46",
+      "src/design-system/index.ts": "35390700523df3c5f876f5c56a57988b",
+      "src/design-system/lib/cn.ts": "fc78b362de4bd6a608937c7f5dc4f505",
+      "src/design-system/theme/arena.css": "099602e988000019db3222b2fa627ecc",
+      "src/design-system/theme/brand-tokens.css": "30eba1fd5dabe095687030fba0631054",
+      "src/design-system/theme/tactile.css": "4f2e50c8b915c4991aa16c5a13ce2015",
+      "src/design-system/theme/theme.css": "e2d297cc5322b169cf98325a392c6260",
+      "src/index.ts": "4ed992f34e1bb40fcca9f3453ebd7056",
+      "src/integrations/supabase/auth-attacher.ts": "dad043cda134d909e52de0346c16625e",
+      "src/integrations/supabase/auth-middleware.ts": "eabaf8c8ba32205717921ce5f255185e",
+      "src/integrations/supabase/client.server.ts": "23f838ab7633e0a97e695f3c500d91aa",
+      "src/integrations/supabase/client.ts": "a34fff98ffd5501f65a07e0b1fb5b283",
+      "src/integrations/supabase/cron-auth.ts": "6c04781ff98ada5977945fae55d39385",
+      "src/integrations/supabase/previewAuthStorage.ts": "7cdafad5272902b4d6c93a03ff5e7f6d",
+      "src/integrations/supabase/types.ts": "3119b56b2d95c926d4a24daf73c08ac2",
       "src/lib/mock-data.ts": "9b9e49a3dbdda5549d5799055c53c991",
       "src/lib/motion.ts": "ce58424b3055ca2886235a1409355d80",
       "src/lib/use-simulated-loading.ts": "e4872c53ac7fcf38882d1a53018de9dd",
       "src/mockup-preview.d.ts": "38969839f35ce2966e32a9f01a5c09ea",
-      "src/routeTree.gen.ts": "8ef1e6d15b4d1c1e792e075e2ad2cb52",
+      "src/routeTree.gen.ts": "e0d5fa3c86b913e5c741d19dd7a9cc42",
       "src/router.tsx": "8f905e713b0eba7fa8148b7995a708c9",
       "src/routes/[__component].preview.$.tsx": "3a40af1fe37daff2e891175a6e6d4f99",
       "src/routes/[__mockup].preview.$.tsx": "5d9f42470848aa60148f20f9580e240e",
-      "src/routes/__root.tsx": "7cfa44a05feb55bdcfef0ad31ea96f95",
-      "src/routes/index.tsx": "375d7d2fb5558d01717a81eb51790043",
-      "src/routes/party.index.tsx": "ef7c9fecc1079dac18352c07af990dbf",
-      "src/routes/party.versus.tsx": "f067a0e248eff98791f17cd0fac768bd",
-      "src/routes/play.random.tsx": "8a386d29200b20042b262ed8154979a3",
-      "src/routes/play.standard.tsx": "8d742011c8f1a0a252d1f7e4710e5b7a",
-      "src/routes/profile.tsx": "746c5d244e05b5985a7ef8f10eb19e63",
-      "src/routes/round.tsx": "a1fd0d9f50e8e10d939a2b2220a8f081",
-      "src/routes/settings.tsx": "5ccc5f4b59601166702cd827cf051d26",
-      "src/routes/vault.tsx": "413c302a046c7362a74f71d7795b82de",
-      "src/styles.css": "c1e278bd9b63e829ea5e7bcfa0b44812",
+      "src/routes/__root.tsx": "86ab71e63bb82222506f59de567daa00",
+      "src/routes/design-system.tsx": "b76569a192b4f5eb185d5d5a456b664f",
+      "src/routes/index.tsx": "36fa6f6651375b4bd6487476936fe315",
+      "src/routes/party.index.tsx": "9a0245c383d6161d8d454e42e2a4106d",
+      "src/routes/party.versus.tsx": "1b48e4605d3e4aeb3c5350593916d074",
+      "src/routes/play.random.tsx": "200302da9fcce9841e30d75f3f01beb6",
+      "src/routes/play.standard.tsx": "3a03056ad3f2a7b2e79412a71a509b6e",
+      "src/routes/profile.tsx": "a6480b8f7941365c0abd33f7e4719690",
+      "src/routes/round.tsx": "31ddffbf90447ff58cf54a54a19e3ebb",
+      "src/routes/settings.tsx": "826274d2109b03c328dd0a3b170c1aaa",
+      "src/routes/vault.tsx": "947ced502086efe78e7c5730885e346b",
+      "src/showcase/styles.css": "1183e653ef370a526dfd34a754fb2e46",
+      "src/styles.css": "d214da48098e22c013d5e0f835c5a5cc",
+      "supabase/config.toml": "3af070c449f0b45b7d8a66a80330ae7a",
       "tsconfig.json": "994abf64c2b9f78b568879f80ed0170e",
       "vite.config.ts": "9f787596cc6f9a2aa3de5a021aed28f3",
       "wrangler.jsonc": "680b897d48e44bcc65fe437c29b38f3b"
@@ -89,311 +326,616 @@
   "tokens": {
     "color": [
       {
-        "name": "--ds-arena-color-bg",
-        "raw": "#0a0b0d",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
+        "name": "--canvas",
+        "raw": "#07080b",
+        "source": "src/design-system/theme/brand-tokens.css"
       },
       {
-        "name": "--ds-arena-color-surface",
-        "raw": "#14161c",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
+        "name": "--surface",
+        "raw": "#141720",
+        "source": "src/design-system/theme/brand-tokens.css"
       },
       {
-        "name": "--ds-arena-color-surface-raised",
-        "raw": "#1b1e26",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
+        "name": "--surface-card",
+        "raw": "#242938",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--border",
+        "raw": "#32384d",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--volt",
+        "raw": "#ccff00",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--purple",
+        "raw": "#a855f7",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--red",
+        "raw": "#ff1e56",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--amber",
+        "raw": "#ffc700",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--streak-orange",
+        "raw": "#ff6b00",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--on-volt",
+        "raw": "#07080b",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--on-red",
+        "raw": "#ffffff",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--volt-dark",
+        "raw": "#8bae00",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--purple-dark",
+        "raw": "#7c3aed",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--red-dark",
+        "raw": "#b0002e",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--amber-dark",
+        "raw": "#b38600",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--purple-tint",
+        "raw": "#1f1030",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--streak-orange-dark",
+        "raw": "#b34a00",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--volt-glow",
+        "raw": "#ccff0033",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--purple-glow",
+        "raw": "#a855f733",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--red-glow",
+        "raw": "#ff1e5633",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--amber-glow",
+        "raw": "#ffc70033",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--streak-glow",
+        "raw": "#ff6b0033",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--carbon-950",
+        "raw": "#07080b",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--carbon-900",
+        "raw": "#11131a",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--carbon-850",
+        "raw": "#141720",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--carbon-700",
+        "raw": "#242938",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--carbon-600",
+        "raw": "#32384d",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--olive-low",
+        "raw": "#1a1d10",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--olive",
+        "raw": "#1e2113",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--olive-high",
+        "raw": "#282b1d",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--olive-pill",
+        "raw": "#333627",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--olive-muted",
+        "raw": "#c4c9ac",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--olive-ink",
+        "raw": "#e2e4cf",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--olive-hint",
+        "raw": "#8e9379",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--divider",
+        "raw": "#1f2432",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--strikeout",
+        "raw": "#6e7488",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--error-container",
+        "raw": "#33000d",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--border-default",
+        "raw": "1.5px",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--border-focus",
+        "raw": "2px",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--border-selected",
+        "raw": "2.5px",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--border-strong",
+        "raw": "3px",
+        "source": "src/design-system/theme/brand-tokens.css"
       },
       {
         "name": "--ds-arena-color-surface-sunken",
-        "raw": "#0f1116",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
-      },
-      {
-        "name": "--ds-arena-color-border",
-        "raw": "#262a34",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
+        "raw": "color-mix(in srgb, var(--canvas), var(--surface) 40%)",
+        "source": "src/design-system/theme/arena.css"
       },
       {
         "name": "--ds-arena-color-border-strong",
-        "raw": "#3a4050",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
-      },
-      {
-        "name": "--ds-arena-color-lime",
-        "raw": "#d7f24a",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
+        "raw": "color-mix(in srgb, var(--border), var(--text) 20%)",
+        "source": "src/design-system/theme/arena.css"
       },
       {
         "name": "--ds-arena-color-lime-dim",
-        "raw": "#8ea22c",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
+        "raw": "color-mix(in srgb, var(--volt), black 35%)",
+        "source": "src/design-system/theme/arena.css"
       },
       {
         "name": "--ds-arena-color-lime-soft",
-        "raw": "rgba(215, 242, 74, 0.12)",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
-      },
-      {
-        "name": "--ds-arena-color-red",
-        "raw": "#f2495c",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
+        "raw": "color-mix(in srgb, var(--volt) 12%, transparent)",
+        "source": "src/design-system/theme/arena.css"
       },
       {
         "name": "--ds-arena-color-red-dim",
-        "raw": "#a3283a",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
+        "raw": "color-mix(in srgb, var(--red), black 35%)",
+        "source": "src/design-system/theme/arena.css"
       },
       {
         "name": "--ds-arena-color-red-soft",
-        "raw": "rgba(242, 73, 92, 0.12)",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
+        "raw": "color-mix(in srgb, var(--red) 12%, transparent)",
+        "source": "src/design-system/theme/arena.css"
       },
       {
         "name": "--ds-arena-color-purple",
-        "raw": "#a76cff",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
+        "raw": "color-mix(in srgb, var(--purple), var(--text) 30%)",
+        "source": "src/design-system/theme/arena.css"
       },
       {
         "name": "--ds-arena-color-purple-dim",
-        "raw": "#6b3fb5",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
+        "raw": "color-mix(in srgb, var(--purple), black 35%)",
+        "source": "src/design-system/theme/arena.css"
       },
       {
         "name": "--ds-arena-color-purple-soft",
-        "raw": "rgba(167, 108, 255, 0.14)",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
-      },
-      {
-        "name": "--ds-arena-color-amber",
-        "raw": "#f6c344",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
+        "raw": "color-mix(in srgb, var(--purple) 14%, transparent)",
+        "source": "src/design-system/theme/arena.css"
       },
       {
         "name": "--ds-arena-color-amber-dim",
-        "raw": "#a8842a",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
+        "raw": "color-mix(in srgb, var(--amber), black 35%)",
+        "source": "src/design-system/theme/arena.css"
       },
       {
         "name": "--ds-arena-color-amber-soft",
-        "raw": "rgba(246, 195, 68, 0.12)",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
-      },
-      {
-        "name": "--ds-arena-color-primary-foreground",
-        "raw": "#0a0b0d",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
-      },
-      {
-        "name": "--ds-arena-color-danger-foreground",
-        "raw": "#ffffff",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
+        "raw": "color-mix(in srgb, var(--amber) 12%, transparent)",
+        "source": "src/design-system/theme/arena.css"
       }
     ],
     "spacing": [
       {
-        "name": "--ds-arena-space-1",
+        "name": "--space-xs",
         "raw": "4px",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
+        "source": "src/design-system/theme/brand-tokens.css"
       },
       {
-        "name": "--ds-arena-space-2",
+        "name": "--space-sm",
         "raw": "8px",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--space-md",
+        "raw": "16px",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--space-lg",
+        "raw": "24px",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--space-xl",
+        "raw": "32px",
+        "source": "src/design-system/theme/brand-tokens.css"
       },
       {
         "name": "--ds-arena-space-3",
         "raw": "12px",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
-      },
-      {
-        "name": "--ds-arena-space-4",
-        "raw": "16px",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
-      },
-      {
-        "name": "--ds-arena-space-5",
-        "raw": "24px",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
-      },
-      {
-        "name": "--ds-arena-space-6",
-        "raw": "32px",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
+        "source": "src/design-system/theme/arena.css"
       },
       {
         "name": "--ds-arena-space-7",
         "raw": "48px",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
+        "source": "src/design-system/theme/arena.css"
       }
     ],
     "typography": [
       {
-        "name": "--ds-arena-color-text",
-        "raw": "#f5f7fa",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
+        "name": "--text",
+        "raw": "#ffffff",
+        "source": "src/design-system/theme/brand-tokens.css"
       },
       {
-        "name": "--ds-arena-color-text-muted",
-        "raw": "#8d95a6",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
+        "name": "--text-secondary",
+        "raw": "#bac2de",
+        "source": "src/design-system/theme/brand-tokens.css"
       },
       {
-        "name": "--ds-arena-color-text-inverse",
-        "raw": "#0a0b0d",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
+        "name": "--text-muted",
+        "raw": "#a3a8bc",
+        "source": "src/design-system/theme/brand-tokens.css"
       },
       {
-        "name": "--ds-arena-font-display",
-        "raw": "\"Anton\", \"Arial Narrow\", sans-serif",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
+        "name": "--purple-text",
+        "raw": "#c084fc",
+        "source": "src/design-system/theme/brand-tokens.css"
       },
       {
-        "name": "--ds-arena-font-body",
-        "raw": "\"Inter\", system-ui, sans-serif",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
+        "name": "--font-display",
+        "raw": "\"Bebas Neue\", \"Arial Narrow\", Impact, sans-serif",
+        "source": "src/design-system/theme/brand-tokens.css"
       },
       {
-        "name": "--ds-arena-font-mono",
+        "name": "--font-brand",
+        "raw": "Anton, Impact, sans-serif",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--font-sans",
+        "raw": "\"Plus Jakarta Sans\", system-ui, sans-serif",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--font-mono",
         "raw": "\"JetBrains Mono\", ui-monospace, monospace",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
+        "source": "src/design-system/theme/brand-tokens.css"
       },
       {
         "name": "--ds-arena-text-display",
         "raw": "2.5rem",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
+        "source": "src/design-system/theme/arena.css"
       },
       {
         "name": "--ds-arena-text-xl",
         "raw": "1.5rem",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
+        "source": "src/design-system/theme/arena.css"
       },
       {
         "name": "--ds-arena-text-lg",
         "raw": "1.125rem",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
+        "source": "src/design-system/theme/arena.css"
       },
       {
         "name": "--ds-arena-text-md",
         "raw": "1rem",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
+        "source": "src/design-system/theme/arena.css"
       },
       {
         "name": "--ds-arena-text-sm",
         "raw": "0.875rem",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
+        "source": "src/design-system/theme/arena.css"
       },
       {
         "name": "--ds-arena-text-xs",
         "raw": "0.75rem",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
+        "source": "src/design-system/theme/arena.css"
+      },
+      {
+        "name": "--ds-arena-text-answer",
+        "raw": "2rem",
+        "source": "src/design-system/theme/arena.css"
+      },
+      {
+        "name": "--ds-arena-text-stat",
+        "raw": "4rem",
+        "source": "src/design-system/theme/arena.css"
+      },
+      {
+        "name": "--ds-arena-text-line",
+        "raw": "1.05",
+        "source": "src/design-system/theme/arena.css"
       }
     ],
     "radius": [
       {
-        "name": "--ds-arena-radius-sm",
-        "raw": "6px",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
+        "name": "--radius-sm",
+        "raw": "8px",
+        "source": "src/design-system/theme/brand-tokens.css"
       },
       {
-        "name": "--ds-arena-radius-md",
+        "name": "--radius-tactile",
         "raw": "10px",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
+        "source": "src/design-system/theme/brand-tokens.css"
       },
       {
-        "name": "--ds-arena-radius-lg",
-        "raw": "14px",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
+        "name": "--radius-md",
+        "raw": "12px",
+        "source": "src/design-system/theme/brand-tokens.css"
       },
       {
-        "name": "--ds-arena-radius-xl",
+        "name": "--radius-lg",
+        "raw": "16px",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--radius-xl",
         "raw": "20px",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
+        "source": "src/design-system/theme/brand-tokens.css"
       },
       {
-        "name": "--ds-arena-radius-pill",
-        "raw": "999px",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
+        "name": "--radius-full",
+        "raw": "9999px",
+        "source": "src/design-system/theme/brand-tokens.css"
       }
     ],
     "shadow": [
       {
+        "name": "--shadow-card",
+        "raw": "0 8px 16px rgba(0, 0, 0, 0.45)",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--shadow-select-volt",
+        "raw": "0 4px 12px rgba(204, 255, 0, 0.2)",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--shadow-select-purple",
+        "raw": "0 4px 12px rgba(168, 85, 247, 0.2)",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--shadow-select-red",
+        "raw": "0 4px 12px rgba(255, 30, 86, 0.2)",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--shadow-urgent",
+        "raw": "0 0 24px 4px rgba(255, 30, 86, 0.04)",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
         "name": "--ds-arena-shadow-press-lime",
-        "raw": "0 4px 0 var(--ds-arena-color-lime-dim)",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
+        "raw": "0 var(--button-bevel) 0 var(--ds-arena-color-lime-dim)",
+        "source": "src/design-system/theme/arena.css"
       },
       {
         "name": "--ds-arena-shadow-press-red",
-        "raw": "0 4px 0 var(--ds-arena-color-red-dim)",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
+        "raw": "0 var(--button-bevel) 0 var(--ds-arena-color-red-dim)",
+        "source": "src/design-system/theme/arena.css"
       },
       {
         "name": "--ds-arena-shadow-press-purple",
-        "raw": "0 4px 0 var(--ds-arena-color-purple-dim)",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
+        "raw": "0 var(--button-bevel) 0 var(--ds-arena-color-purple-dim)",
+        "source": "src/design-system/theme/arena.css"
       },
       {
         "name": "--ds-arena-shadow-press-amber",
-        "raw": "0 4px 0 var(--ds-arena-color-amber-dim)",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
-      },
-      {
-        "name": "--ds-arena-shadow-glow-lime",
-        "raw": "0 0 24px rgba(215, 242, 74, 0.35)",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
-      },
-      {
-        "name": "--ds-arena-shadow-glow-purple",
-        "raw": "0 0 28px rgba(167, 108, 255, 0.35)",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
-      },
-      {
-        "name": "--ds-arena-shadow-card",
-        "raw": "0 2px 12px rgba(0, 0, 0, 0.5)",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
+        "raw": "0 var(--button-bevel) 0 var(--ds-arena-color-amber-dim)",
+        "source": "src/design-system/theme/arena.css"
       }
     ],
     "other": [
       {
-        "name": "--ds-arena-tracking-label",
-        "raw": "0.12em",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
+        "name": "--pedal-height",
+        "raw": "120px",
+        "source": "src/design-system/theme/brand-tokens.css"
       },
       {
-        "name": "--ds-arena-duration-fast",
-        "raw": "90ms",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
+        "name": "--pedal-skip-height",
+        "raw": "52px",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--pedal-lift",
+        "raw": "8px",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--button-bevel",
+        "raw": "4px",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--button-height",
+        "raw": "52px",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--tach-height",
+        "raw": "12px",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--topbar-height",
+        "raw": "56px",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--nav-height",
+        "raw": "64px",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--icon-md",
+        "raw": "24px",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--icon-sm",
+        "raw": "20px",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--opacity-disabled",
+        "raw": "0.38",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--opacity-mesh",
+        "raw": "0.04",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--duration-press",
+        "raw": "60ms",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--duration-release",
+        "raw": "260ms",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--duration-select",
+        "raw": "180ms",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--duration-pill",
+        "raw": "160ms",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--duration-nav",
+        "raw": "250ms",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--duration-verdict",
+        "raw": "600ms",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--duration-thump",
+        "raw": "400ms",
+        "source": "src/design-system/theme/brand-tokens.css"
+      },
+      {
+        "name": "--ds-arena-tracking-label",
+        "raw": "0",
+        "source": "src/design-system/theme/arena.css"
       },
       {
         "name": "--ds-arena-ease-out",
         "raw": "cubic-bezier(0.2, 0.8, 0.2, 1)",
-        "source": "src/design-system/more-or-less-admin-site-72d612/design-system/theme/tokens.css"
+        "source": "src/design-system/theme/arena.css"
       },
       {
-        "name": "--app-snap",
-        "raw": "180ms",
-        "source": "src/styles.css"
+        "name": "--ds-arena-control-sm",
+        "raw": "36px",
+        "source": "src/design-system/theme/arena.css"
       },
       {
-        "name": "--app-settle",
-        "raw": "320ms",
-        "source": "src/styles.css"
+        "name": "--ds-arena-control-lg",
+        "raw": "60px",
+        "source": "src/design-system/theme/arena.css"
       },
       {
-        "name": "--app-hairline",
-        "raw": "1px",
-        "source": "src/styles.css"
+        "name": "--ds-arena-topic-height",
+        "raw": "56px",
+        "source": "src/design-system/theme/arena.css"
       },
       {
-        "name": "--app-hairline-strong",
+        "name": "--ds-arena-rank-size",
+        "raw": "32px",
+        "source": "src/design-system/theme/arena.css"
+      },
+      {
+        "name": "--ds-arena-display-weight",
+        "raw": "400",
+        "source": "src/design-system/theme/arena.css"
+      },
+      {
+        "name": "--ds-arena-mesh-pitch",
+        "raw": "8px",
+        "source": "src/design-system/theme/arena.css"
+      },
+      {
+        "name": "--ds-arena-mesh-dot",
         "raw": "2px",
-        "source": "src/styles.css"
+        "source": "src/design-system/theme/arena.css"
       }
     ]
   },
   "components": [
     {
       "name": "AnswerButton",
-      "file": "src/design-system/more-or-less-admin-site-72d612/design-system/components/AnswerButton",
+      "file": "src/design-system/components/AnswerButton.tsx",
       "import_path": "",
       "props": [
         {
@@ -406,11 +948,21 @@
           ],
           "required": true
         }
+      ],
+      "usage": "Commit a round answer with an oversized tactile pedal.",
+      "examples": [
+        {
+          "label": "Typical use",
+          "code": "\u003cAnswerButton choice=\"more\" onClick={submitMore}\u003eMORE\u003c/AnswerButton\u003e"
+        }
+      ],
+      "antipatterns": [
+        "Do not use it for navigation or give skip equal prominence to MORE and LESS."
       ]
     },
     {
       "name": "Badge",
-      "file": "src/design-system/more-or-less-admin-site-72d612/design-system/components/Badge",
+      "file": "src/design-system/components/Badge.tsx",
       "import_path": "",
       "props": [
         {
@@ -425,11 +977,21 @@
           ],
           "default": "neutral"
         }
+      ],
+      "usage": "Label a status, mode, or compact counter with a semantic tone.",
+      "examples": [
+        {
+          "label": "Typical use",
+          "code": "\u003cBadge tone=\"purple\"\u003eDAILY BLITZ\u003c/Badge\u003e"
+        }
+      ],
+      "antipatterns": [
+        "Do not rely on color alone or use badges as buttons."
       ]
     },
     {
       "name": "Button",
-      "file": "src/design-system/more-or-less-admin-site-72d612/design-system/components/Button",
+      "file": "src/design-system/components/Button.tsx",
       "import_path": "",
       "props": [
         {
@@ -454,11 +1016,21 @@
           ],
           "default": "md"
         }
+      ],
+      "usage": "Use a tactile action for a forward command, and ghost for secondary actions.",
+      "examples": [
+        {
+          "label": "Typical use",
+          "code": "\u003cButton variant=\"daily\" size=\"lg\" onClick={playDaily}\u003ePLAY NOW\u003c/Button\u003e"
+        }
+      ],
+      "antipatterns": [
+        "Do not flatten the bevel or pick appearances with arbitrary styles."
       ]
     },
     {
       "name": "Card",
-      "file": "src/design-system/more-or-less-admin-site-72d612/design-system/components/Card",
+      "file": "src/design-system/components/Card.tsx",
       "import_path": "",
       "props": [
         {
@@ -472,21 +1044,51 @@
           ],
           "default": "default"
         }
+      ],
+      "usage": "Frame an individual repeated item or a featured playable pack.",
+      "examples": [
+        {
+          "label": "Typical use",
+          "code": "\u003cCard variant=\"featured\"\u003e\u003cCardLabel\u003eDAILY BLITZ\u003c/CardLabel\u003e\u003cCardTitle\u003eDeep sea creatures\u003c/CardTitle\u003e\u003c/Card\u003e"
+        }
+      ],
+      "antipatterns": [
+        "Do not nest cards or use them to frame whole page sections."
+      ]
+    },
+    {
+      "name": "CardTitle",
+      "file": "src/design-system/components/Card.tsx",
+      "import_path": "",
+      "usage": "Give a card a concise display title.",
+      "examples": [
+        {
+          "label": "Typical use",
+          "code": "\u003cCardTitle\u003eDeep sea creatures\u003c/CardTitle\u003e"
+        }
+      ],
+      "antipatterns": [
+        "Do not replace the page heading with a card title."
       ]
     },
     {
       "name": "CardLabel",
-      "file": "src/design-system/more-or-less-admin-site-72d612/design-system/components/Card",
-      "import_path": ""
-    },
-    {
-      "name": "CardTitle",
-      "file": "src/design-system/more-or-less-admin-site-72d612/design-system/components/Card",
-      "import_path": ""
+      "file": "src/design-system/components/Card.tsx",
+      "import_path": "",
+      "usage": "Add compact uppercase metadata to a framed item.",
+      "examples": [
+        {
+          "label": "Typical use",
+          "code": "\u003cCardLabel\u003eSTANDARD · 5 ROUNDS\u003c/CardLabel\u003e"
+        }
+      ],
+      "antipatterns": [
+        "Do not use labels for long explanations or primary headings."
+      ]
     },
     {
       "name": "CodeInput",
-      "file": "src/design-system/more-or-less-admin-site-72d612/design-system/components/CodeInput",
+      "file": "src/design-system/components/CodeInput.tsx",
       "import_path": "",
       "props": [
         {
@@ -503,11 +1105,21 @@
           "name": "error",
           "type": "string"
         }
+      ],
+      "usage": "Collect room codes, topics, or search input with a real label and optional error.",
+      "examples": [
+        {
+          "label": "Typical use",
+          "code": "\u003cCodeInput label=\"Room code\" value={code} onChange={handleCodeChange} error={codeError} /\u003e"
+        }
+      ],
+      "antipatterns": [
+        "Do not use a placeholder as the only label."
       ]
     },
     {
       "name": "LeaderboardRow",
-      "file": "src/design-system/more-or-less-admin-site-72d612/design-system/components/LeaderboardRow",
+      "file": "src/design-system/components/LeaderboardRow.tsx",
       "import_path": "",
       "props": [
         {
@@ -525,11 +1137,21 @@
           "type": "string",
           "required": true
         }
+      ],
+      "usage": "Render a player standing inside a list.",
+      "examples": [
+        {
+          "label": "Typical use",
+          "code": "\u003cul\u003e\u003cLeaderboardRow rank={1} name=\"Alex\" score=\"2,400\" /\u003e\u003c/ul\u003e"
+        }
+      ],
+      "antipatterns": [
+        "Do not omit the parent list or color scores as warning states."
       ]
     },
     {
       "name": "NavBar",
-      "file": "src/design-system/more-or-less-admin-site-72d612/design-system/components/NavBar",
+      "file": "src/design-system/components/NavBar.tsx",
       "import_path": "",
       "props": [
         {
@@ -545,11 +1167,21 @@
           "name": "trailing",
           "type": "any"
         }
+      ],
+      "usage": "Use a centered screen title with balanced leading and trailing slots.",
+      "examples": [
+        {
+          "label": "Typical use",
+          "code": "\u003cNavBar title=\"Vault\" trailing={\u003cBadge tone=\"purple\"\u003eSEASON 3\u003c/Badge\u003e} /\u003e"
+        }
+      ],
+      "antipatterns": [
+        "Do not let trailing controls push the title off center."
       ]
     },
     {
       "name": "ProgressBar",
-      "file": "src/design-system/more-or-less-admin-site-72d612/design-system/components/ProgressBar",
+      "file": "src/design-system/components/ProgressBar.tsx",
       "import_path": "",
       "props": [
         {
@@ -577,11 +1209,21 @@
           "type": "string",
           "required": true
         }
+      ],
+      "usage": "Display bounded progress with an accessible name.",
+      "examples": [
+        {
+          "label": "Typical use",
+          "code": "\u003cProgressBar label=\"Season progress\" value={6} max={10} tone=\"purple\" /\u003e"
+        }
+      ],
+      "antipatterns": [
+        "Do not omit the label or use it as an indeterminate loading indicator."
       ]
     },
     {
       "name": "ResultBanner",
-      "file": "src/design-system/more-or-less-admin-site-72d612/design-system/components/ResultBanner",
+      "file": "src/design-system/components/ResultBanner.tsx",
       "import_path": "",
       "props": [
         {
@@ -593,11 +1235,21 @@
           ],
           "required": true
         }
+      ],
+      "usage": "Announce the result of an answered round.",
+      "examples": [
+        {
+          "label": "Typical use",
+          "code": "\u003cResultBanner outcome=\"correct\" /\u003e"
+        }
+      ],
+      "antipatterns": [
+        "Do not use custom verdict copy or rely on animation alone."
       ]
     },
     {
       "name": "ShotClock",
-      "file": "src/design-system/more-or-less-admin-site-72d612/design-system/components/ShotClock",
+      "file": "src/design-system/components/ShotClock.tsx",
       "import_path": "",
       "props": [
         {
@@ -615,11 +1267,21 @@
           "type": "string",
           "default": "Shot clock"
         }
+      ],
+      "usage": "Show the countdown readout and remaining-time track.",
+      "examples": [
+        {
+          "label": "Typical use",
+          "code": "\u003cShotClock remaining={8.5} total={12} /\u003e"
+        }
+      ],
+      "antipatterns": [
+        "Do not use it for reward progress or omit the total duration."
       ]
     },
     {
       "name": "StatValue",
-      "file": "src/design-system/more-or-less-admin-site-72d612/design-system/components/StatValue",
+      "file": "src/design-system/components/StatValue.tsx",
       "import_path": "",
       "props": [
         {
@@ -640,11 +1302,21 @@
           ],
           "default": "correct"
         }
+      ],
+      "usage": "Reveal a verified number with its unit.",
+      "examples": [
+        {
+          "label": "Typical use",
+          "code": "\u003cStatValue value={70} unit=\"mph\" tone=\"correct\" /\u003e"
+        }
+      ],
+      "antipatterns": [
+        "Do not hide the unit when it is needed to interpret the value."
       ]
     },
     {
       "name": "TabBar",
-      "file": "src/design-system/more-or-less-admin-site-72d612/design-system/components/TabBar",
+      "file": "src/design-system/components/TabBar.tsx",
       "import_path": "",
       "props": [
         {
@@ -661,11 +1333,21 @@
           "name": "onSelect",
           "type": "function"
         }
+      ],
+      "usage": "Switch among primary app destinations with a named current item.",
+      "examples": [
+        {
+          "label": "Typical use",
+          "code": "\u003cTabBar items={tabs} activeId={activeTab} onSelect={selectTab} /\u003e"
+        }
+      ],
+      "antipatterns": [
+        "Do not show it during active gameplay or use it for filters."
       ]
     },
     {
       "name": "TierRow",
-      "file": "src/design-system/more-or-less-admin-site-72d612/design-system/components/TierRow",
+      "file": "src/design-system/components/TierRow.tsx",
       "import_path": "",
       "props": [
         {
@@ -702,11 +1384,21 @@
           "name": "action",
           "type": "any"
         }
+      ],
+      "usage": "Render a reward milestone with its explicit completed, active, or locked state.",
+      "examples": [
+        {
+          "label": "Typical use",
+          "code": "\u003cTierRow eyebrow=\"TIER 3\" title=\"Trivia Machine\" state=\"active\" value={6} max={10} /\u003e"
+        }
+      ],
+      "antipatterns": [
+        "Do not convey locking only through color or opacity."
       ]
     },
     {
       "name": "TopicTile",
-      "file": "src/design-system/more-or-less-admin-site-72d612/design-system/components/TopicTile",
+      "file": "src/design-system/components/TopicTile.tsx",
       "import_path": "",
       "props": [
         {
@@ -714,6 +1406,110 @@
           "type": "boolean",
           "default": "false"
         }
+      ],
+      "usage": "Select a topic with a keyboard-reachable pressed state.",
+      "examples": [
+        {
+          "label": "Typical use",
+          "code": "\u003cTopicTile selected={topic === \"Space\"} onClick={() =\u003e setTopic(\"Space\")}\u003eSpace\u003c/TopicTile\u003e"
+        }
+      ],
+      "antipatterns": [
+        "Do not replace it with a clickable non-semantic container."
+      ]
+    },
+    {
+      "name": "Icon",
+      "file": "src/design-system/components/Icon.tsx",
+      "import_path": "",
+      "props": [
+        {
+          "name": "name",
+          "type": "enum",
+          "values": [
+            "back",
+            "bolt",
+            "calendar",
+            "check",
+            "chevronRight",
+            "close",
+            "contrast",
+            "copy",
+            "cutthroat",
+            "deck",
+            "duel",
+            "edit",
+            "email",
+            "error",
+            "flag",
+            "flame",
+            "forward",
+            "gift",
+            "heart",
+            "history",
+            "info",
+            "keyboard",
+            "lock",
+            "mic",
+            "motionOff",
+            "music",
+            "musicOff",
+            "mute",
+            "notifications",
+            "party",
+            "partyPopper",
+            "people",
+            "person",
+            "personAdd",
+            "play",
+            "profile",
+            "replay",
+            "school",
+            "screenReader",
+            "search",
+            "settings",
+            "share",
+            "shield",
+            "soundOff",
+            "soundOn",
+            "textSize",
+            "timer",
+            "trending",
+            "trophy",
+            "unmute",
+            "vault",
+            "verified",
+            "vibration",
+            "visibility",
+            "visibilityOff",
+            "warning"
+          ],
+          "required": true
+        },
+        {
+          "name": "size",
+          "type": "enum",
+          "values": [
+            "sm",
+            "md",
+            "lg"
+          ],
+          "default": "md"
+        },
+        {
+          "name": "title",
+          "type": "string"
+        }
+      ],
+      "usage": "Use a real bundled More or Less glyph, tinted by its section text color.",
+      "examples": [
+        {
+          "label": "Decorative action icon",
+          "code": "\u003cButton\u003e\u003cIcon name=\"play\" size=\"sm\" /\u003ePLAY NOW\u003c/Button\u003e"
+        }
+      ],
+      "antipatterns": [
+        "Do not use emoji, substitute icon packs, or rely on a decorative icon to name an action."
       ]
     }
   ],
@@ -732,6 +1528,321 @@
       "file": "src/assets/daily-deep-sea.jpg",
       "kind": "image",
       "format": "jpg"
+    },
+    {
+      "file": "src/assets/fonts/Anton-Regular.ttf",
+      "kind": "font",
+      "format": "ttf"
+    },
+    {
+      "file": "src/assets/fonts/BebasNeue-Regular.ttf",
+      "kind": "font",
+      "format": "ttf"
+    },
+    {
+      "file": "src/assets/fonts/JetBrainsMono-Variable.ttf",
+      "kind": "font",
+      "format": "ttf"
+    },
+    {
+      "file": "src/assets/fonts/PlusJakartaSans-Variable.ttf",
+      "kind": "font",
+      "format": "ttf"
+    },
+    {
+      "file": "src/assets/icons/back.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/bolt.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/calendar.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/check.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/chevronRight.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/close.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/contrast.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/copy.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/cutthroat.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/deck.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/duel.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/edit.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/email.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/error.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/flag.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/flame.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/forward.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/gift.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/heart.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/history.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/info.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/keyboard.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/lock.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/mic.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/motionOff.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/music.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/musicOff.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/mute.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/notifications.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/party.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/partyPopper.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/people.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/person.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/personAdd.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/play.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/profile.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/replay.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/school.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/screenReader.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/search.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/settings.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/share.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/shield.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/soundOff.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/soundOn.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/textSize.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/timer.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/trending.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/trophy.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/unmute.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/vault.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/verified.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/vibration.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/visibility.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/visibilityOff.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/icons/warning.svg",
+      "kind": "icon",
+      "format": "svg"
+    },
+    {
+      "file": "src/assets/logos/app-icon-512.png",
+      "kind": "logo",
+      "format": "png"
+    },
+    {
+      "file": "src/assets/logos/more-or-less-icon.png",
+      "kind": "logo",
+      "format": "png"
+    },
+    {
+      "file": "src/assets/logos/snaptapp-mark.svg",
+      "kind": "logo",
+      "format": "svg"
     },
     {
       "file": "src/assets/tier-emblem.png",

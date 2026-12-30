@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none">
+  <defs>
+    <clipPath id="cutthroat-bones-clip" clipPathUnits="userSpaceOnUse">
+      <path fill-rule="evenodd" clip-rule="evenodd" d="M0 0h24v24H0zM12 2.9C7.55 2.9 4.45 6.05 4.45 10.1c0 2.55 1.25 4.4 2.85 5.45v1.5c0 1.2 1.8 2.1 4.7 2.1s4.7-.9 4.7-2.1v-1.5c1.6-1.05 2.85-2.9 2.85-5.45C19.55 6.05 16.45 2.9 12 2.9z"></path>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#cutthroat-bones-clip)" clip-rule="evenodd">
+    <path stroke="currentColor" stroke-width="1.75" stroke-linecap="round" d="M2.45 5.8L21.55 21.5M21.55 5.8L2.45 21.5"></path>
+    <circle cx="2.45" cy="5.8" r="1.6" fill="currentColor"></circle>
+    <circle cx="21.55" cy="5.8" r="1.6" fill="currentColor"></circle>
+    <circle cx="2.45" cy="21.5" r="1.6" fill="currentColor"></circle>
+    <circle cx="21.55" cy="21.5" r="1.6" fill="currentColor"></circle>
+  </g>
+  <path fill="currentColor" fill-rule="evenodd" d="M12 2.9C7.55 2.9 4.45 6.05 4.45 10.1c0 2.55 1.25 4.4 2.85 5.45v1.5c0 1.2 1.8 2.1 4.7 2.1s4.7-.9 4.7-2.1v-1.5c1.6-1.05 2.85-2.9 2.85-5.45C19.55 6.05 16.45 2.9 12 2.9zM6.85 9.35A2.3 2.45 0 1 1 11.45 9.35A2.3 2.45 0 1 1 6.85 9.35ZM12.55 9.35A2.3 2.45 0 1 1 17.15 9.35A2.3 2.45 0 1 1 12.55 9.35ZM12 12.05L10.4 14.7h3.2L12 12.05z"></path>
+</svg>

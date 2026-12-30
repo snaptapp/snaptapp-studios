@@ -2,17 +2,18 @@
 // Re-exports the components from this attached library so consumer
 // imports through `@/design-system/{slug}` resolve uniformly.
 
-export { AnswerButton } from "./design-system/more-or-less-admin-site-72d612/design-system/components/AnswerButton";
-export { Badge } from "./design-system/more-or-less-admin-site-72d612/design-system/components/Badge";
-export { Button } from "./design-system/more-or-less-admin-site-72d612/design-system/components/Button";
-export { Card, CardLabel, CardTitle } from "./design-system/more-or-less-admin-site-72d612/design-system/components/Card";
-export { CodeInput } from "./design-system/more-or-less-admin-site-72d612/design-system/components/CodeInput";
-export { LeaderboardRow } from "./design-system/more-or-less-admin-site-72d612/design-system/components/LeaderboardRow";
-export { NavBar } from "./design-system/more-or-less-admin-site-72d612/design-system/components/NavBar";
-export { ProgressBar } from "./design-system/more-or-less-admin-site-72d612/design-system/components/ProgressBar";
-export { ResultBanner } from "./design-system/more-or-less-admin-site-72d612/design-system/components/ResultBanner";
-export { ShotClock } from "./design-system/more-or-less-admin-site-72d612/design-system/components/ShotClock";
-export { StatValue } from "./design-system/more-or-less-admin-site-72d612/design-system/components/StatValue";
-export { TabBar } from "./design-system/more-or-less-admin-site-72d612/design-system/components/TabBar";
-export { TierRow } from "./design-system/more-or-less-admin-site-72d612/design-system/components/TierRow";
-export { TopicTile } from "./design-system/more-or-less-admin-site-72d612/design-system/components/TopicTile";
+export { AnswerButton } from "./design-system/components/AnswerButton";
+export { Badge } from "./design-system/components/Badge";
+export { Button } from "./design-system/components/Button";
+export { Card, CardLabel, CardTitle } from "./design-system/components/Card";
+export { CodeInput } from "./design-system/components/CodeInput";
+export { Icon } from "./design-system/components/Icon";
+export { LeaderboardRow } from "./design-system/components/LeaderboardRow";
+export { NavBar } from "./design-system/components/NavBar";
+export { ProgressBar } from "./design-system/components/ProgressBar";
+export { ResultBanner } from "./design-system/components/ResultBanner";
+export { ShotClock } from "./design-system/components/ShotClock";
+export { StatValue } from "./design-system/components/StatValue";
+export { TabBar } from "./design-system/components/TabBar";
+export { TierRow } from "./design-system/components/TierRow";
+export { TopicTile } from "./design-system/components/TopicTile";
